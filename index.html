@@ -1,0 +1,2203 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="梅鲁山、肯尼亚山、乞力马扎罗四条徒步路线（Momella、Sirimon–Chogoria、Rongai、Northern Circuit）的独立田野比较：实景地貌、海拔节奏、人流真相、高反安全、背夫伦理、预算与签证。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="东非高山徒步路线田野指南｜梅鲁山・肯尼亚山・乞力马扎罗">
+<meta property="og:description" content="三座山、四条路线的独立取舍指南：荒野感、海拔适应曲线、后勤伦理核查与 2027 年 1 月底出行规划。">
+<meta property="og:image" content="./assets/hero-kili.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1e3128">
+<title>东非高山徒步路线田野指南｜梅鲁山・肯尼亚山・乞力马扎罗</title>
+<style>
+:root {
+  --bg: #f5f3ec;
+  --paper: #fffefb;
+  --paper-subtle: #efece2;
+  --ink: #1b241d;
+  --ink-soft: #334036;
+  --muted: #5f6b61;
+  --line: rgba(27, 36, 29, 0.11);
+  --line-strong: rgba(27, 36, 29, 0.22);
+  --pine: #274a3b;
+  --pine-deep: #182c23;
+  --pine-tint: #e7efe9;
+  --ochre: #96542b;
+  --ochre-tint: #f6ece3;
+  --sand: #ece6d8;
+  --radius-lg: 18px;
+  --radius-md: 13px;
+  --radius-sm: 9px;
+  --shadow-sm: 0 4px 16px rgba(24, 34, 27, 0.05);
+  --shadow-md: 0 14px 36px rgba(24, 34, 27, 0.08);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.68 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; }
+a { color: var(--pine); text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color .18s ease; }
+@media (hover: hover) and (pointer: fine) {
+  a:hover { color: var(--ochre); }
+}
+
+/* Hero Header */
+.hero {
+  position: relative;
+  color: #f8f6ef;
+  background: var(--pine-deep);
+  overflow: hidden;
+  min-height: 500px;
+  display: flex;
+  align-items: flex-end;
+}
+.hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 46%;
+  filter: brightness(0.84) contrast(1.04);
+}
+.hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(17, 29, 23, 0.34) 0%,
+    rgba(17, 29, 23, 0.52) 42%,
+    rgba(16, 27, 21, 0.92) 86%,
+    rgba(16, 27, 21, 0.97) 100%
+  );
+}
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 84px 24px 44px;
+}
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 600;
+  color: #d6e2d8;
+}
+.eyebrow svg { width: 15px; height: 15px; stroke: currentColor; }
+.hero h1 {
+  font-size: clamp(30px, 4.8vw, 52px);
+  line-height: 1.14;
+  margin: 14px 0 16px;
+  max-width: 860px;
+  letter-spacing: -.03em;
+  font-weight: 750;
+}
+.hero-lead {
+  max-width: 760px;
+  color: rgba(244, 242, 234, 0.88);
+  margin: 0;
+  font-size: clamp(15.5px, 1.8vw, 17.5px);
+  line-height: 1.68;
+}
+.hero-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+.meta-pills {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.pill {
+  background: rgba(255, 254, 250, 0.11);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 254, 250, 0.22);
+  border-radius: 999px;
+  padding: 5px 13px;
+  font-size: 12.5px;
+  color: #eef2ec;
+}
+.hero-caption {
+  font-size: 12px;
+  color: rgba(232, 238, 232, 0.68);
+}
+
+/* Sticky Section Nav */
+.subnav {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(245, 243, 236, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.subnav-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.subnav-inner::-webkit-scrollbar { display: none; }
+.subnav a {
+  flex-shrink: 0;
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 550;
+  padding: 12px 11px;
+  border-bottom: 2px solid transparent;
+  transition: color .16s ease, border-color .16s ease;
+}
+.subnav a.active {
+  color: var(--pine);
+  border-bottom-color: var(--pine);
+  font-weight: 650;
+}
+@media (hover: hover) and (pointer: fine) {
+  .subnav a:hover { color: var(--ink); }
+}
+
+/* Layout Containers */
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 20px 24px 80px;
+}
+section {
+  margin: 48px 0;
+  scroll-margin-top: 62px;
+}
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.section-num {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  color: var(--ochre);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 4px;
+}
+h2 {
+  font-size: clamp(22px, 2.6vw, 27px);
+  line-height: 1.26;
+  margin: 0;
+  letter-spacing: -.02em;
+  color: var(--ink);
+}
+h3 {
+  font-size: 18.5px;
+  line-height: 1.32;
+  margin: 0 0 8px;
+  letter-spacing: -.01em;
+}
+.small { font-size: 13px; color: var(--muted); }
+.note {
+  font-size: 13.5px;
+  line-height: 1.66;
+  color: var(--ink-soft);
+  background: var(--paper-subtle);
+  border-left: 3px solid #8c7b58;
+  padding: 13px 16px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  margin: 16px 0 0;
+}
+
+/* 01: Three Mountains Overview Cards */
+.mtn-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.mtn-card {
+  min-width: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+.mtn-photo {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #d8d5ca;
+  cursor: zoom-in;
+}
+.mtn-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .45s cubic-bezier(.2,.7,.2,1);
+}
+@media (hover: hover) and (pointer: fine) {
+  .mtn-photo:hover img { transform: scale(1.035); }
+}
+.mtn-photo .country-chip {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  background: rgba(20, 31, 25, 0.76);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #f6f4ec;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.mtn-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.mtn-title-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+.mtn-en {
+  font-size: 12.5px;
+  color: var(--muted);
+  font-weight: 500;
+}
+.mtn-elev {
+  margin: 10px 0 10px;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.mtn-elev strong {
+  font-size: 28px;
+  font-weight: 760;
+  color: var(--pine);
+  letter-spacing: -.02em;
+  line-height: 1.1;
+}
+.mtn-elev span {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.mtn-body p {
+  margin: 0 0 14px;
+  font-size: 14px;
+  color: var(--ink-soft);
+  flex: 1;
+}
+.mtn-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 12.5px;
+}
+.mtn-facts div span { display: block; color: var(--muted); font-size: 11.5px; }
+.mtn-facts div b { color: var(--ink); font-weight: 650; }
+
+/* Interactive Decision Matcher */
+.compass-box {
+  margin-top: 22px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  box-shadow: var(--shadow-sm);
+}
+.compass-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.compass-top h3 { margin: 0; font-size: 17px; }
+.chip-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.chip-btn {
+  appearance: none;
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  color: var(--ink-soft);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 550;
+  cursor: pointer;
+  transition: background .16s ease, color .16s ease, border-color .16s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .chip-btn:hover { border-color: var(--pine); color: var(--pine); }
+}
+.chip-btn[aria-pressed="true"] {
+  background: var(--pine);
+  border-color: var(--pine);
+  color: #fffefb;
+}
+.compass-result {
+  margin-top: 16px;
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  background: var(--pine-tint);
+  border: 1px solid rgba(39, 74, 59, 0.16);
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.compass-pick-tag {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--pine);
+  margin-bottom: 4px;
+}
+.compass-result h4 {
+  margin: 0 0 6px;
+  font-size: 19px;
+  color: var(--pine-deep);
+}
+.compass-result p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+.compass-tradeoff {
+  background: rgba(255, 254, 251, 0.72);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+.compass-tradeoff b {
+  display: block;
+  color: var(--ochre);
+  margin-bottom: 4px;
+  font-size: 12.5px;
+}
+
+/* 02: Comparison Table */
+.filter-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--paper);
+  box-shadow: var(--shadow-sm);
+  -webkit-overflow-scrolling: touch;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 780px;
+  font-size: 14px;
+}
+th, td {
+  padding: 13px 15px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+th {
+  background: #ecefe8;
+  color: #293b30;
+  font-size: 13px;
+  font-weight: 700;
+}
+tr:last-child td { border-bottom: 0; }
+td:first-child, th:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  width: 152px;
+  min-width: 136px;
+}
+td:first-child {
+  background: #faf9f4;
+  font-weight: 650;
+  color: #2c3e32;
+  border-right: 1px solid var(--line);
+}
+th:first-child {
+  z-index: 3;
+  background: #e5e9e0;
+  border-right: 1px solid var(--line);
+}
+col.highlight-col, td.is-highlighted, th.is-highlighted {
+  background-color: rgba(39, 74, 59, 0.06);
+}
+th.is-highlighted {
+  background-color: #d9e5dc;
+  color: var(--pine-deep);
+}
+
+/* 03: Route Deep-Dive Cards + Elevation SVG Chart */
+.elev-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-sm);
+}
+.elev-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.elev-header h3 { margin: 0; font-size: 17px; }
+.elev-legend {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: none;
+  font: inherit;
+  color: var(--ink-soft);
+}
+.legend-item[aria-pressed="true"] {
+  background: var(--paper-subtle);
+  border-color: var(--line-strong);
+  font-weight: 650;
+}
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.elev-svg-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+.elev-svg-wrap svg {
+  width: 100%;
+  min-width: 620px;
+  height: auto;
+  display: block;
+}
+.elev-caption {
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: var(--muted);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.route-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.route-card {
+  min-width: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+.route-photo {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #dcd8cd;
+  cursor: zoom-in;
+}
+.route-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .45s cubic-bezier(.2,.7,.2,1);
+}
+@media (hover: hover) and (pointer: fine) {
+  .route-photo:hover img { transform: scale(1.035); }
+}
+.route-badge-bar {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  pointer-events: none;
+}
+.route-tag {
+  background: rgba(22, 34, 27, 0.8);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #f7f5ed;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.route-peak-tag {
+  background: rgba(255, 254, 251, 0.9);
+  color: var(--pine-deep);
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.route-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.route-fit {
+  font-size: 14px;
+  color: var(--pine);
+  font-weight: 600;
+  margin: 2px 0 12px;
+}
+.route-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 14px;
+  border-left: 2px solid var(--pine-tint);
+  padding-left: 13px;
+  font-size: 13.5px;
+  flex: 1;
+}
+.route-steps li {
+  position: relative;
+  margin-bottom: 7px;
+  color: var(--ink-soft);
+}
+.route-steps li::before {
+  content: "";
+  position: absolute;
+  left: -18px;
+  top: 8px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--pine);
+}
+.route-steps li b {
+  color: var(--ink);
+  font-weight: 650;
+  margin-right: 4px;
+}
+.route-caution {
+  background: var(--ochre-tint);
+  border-radius: var(--radius-sm);
+  padding: 10px 13px;
+  font-size: 13px;
+  color: #5b341b;
+  line-height: 1.58;
+}
+
+/* 04: Field Terrain & Crowding Reality */
+.terrain-strip {
+  display: grid;
+  grid-template-columns: 1.05fr 1.25fr;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+.terrain-card {
+  min-width: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+.terrain-photo {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  cursor: zoom-in;
+  background: #dcd8cd;
+}
+.terrain-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.terrain-caption {
+  padding: 14px 18px;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+.terrain-caption b {
+  display: block;
+  color: var(--ink);
+  margin-bottom: 3px;
+  font-size: 14.5px;
+}
+
+.callout-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.callout-card {
+  min-width: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+}
+.callout-card h3 {
+  color: var(--pine);
+  font-size: 17.5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.callout-card h3 span {
+  font-size: 12px;
+  font-weight: 550;
+  color: var(--muted);
+}
+.callout-card p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+/* 06: Labor & Porter Ethics Split Feature */
+.ethics-banner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.3fr);
+  gap: 20px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow-sm);
+}
+.ethics-photo {
+  min-height: 250px;
+  overflow: hidden;
+  cursor: zoom-in;
+  background: #d8d5ca;
+}
+.ethics-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+}
+.ethics-intro {
+  padding: 22px 24px 22px 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.ethics-intro h3 {
+  font-size: 19px;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+.ethics-intro p {
+  margin: 0 0 12px;
+  font-size: 14.5px;
+  color: var(--ink-soft);
+}
+.ethics-intro .small { margin: 0; }
+
+.inquiry-card {
+  margin-top: 16px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+}
+.inquiry-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.inquiry-head h3 { margin: 0; font-size: 16.5px; }
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--pine);
+  color: #fffefb;
+  border: 1px solid var(--pine);
+  border-radius: 999px;
+  padding: 8px 15px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .16s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .action-btn:hover { background: var(--pine-deep); }
+}
+.action-btn.ghost {
+  background: transparent;
+  color: var(--ink-soft);
+  border-color: var(--line-strong);
+}
+@media (hover: hover) and (pointer: fine) {
+  .action-btn.ghost:hover { border-color: var(--pine); color: var(--pine); background: transparent; }
+}
+.action-btn svg { width: 14px; height: 14px; stroke: currentColor; }
+.seven-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 18px;
+  margin: 0;
+  padding-left: 20px;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+.email-drawer {
+  margin-top: 12px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+.email-drawer summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--pine);
+}
+.email-drawer pre {
+  margin: 10px 0 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font: 12.5px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color: var(--ink-soft);
+}
+
+/* 07: Budget & Timeline Visual Bars */
+.budget-bars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+.budget-item {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 15px 18px;
+}
+.budget-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.budget-item-top b { font-size: 15px; color: var(--ink); }
+.budget-item-top span { font-size: 13.5px; font-weight: 700; color: var(--pine); }
+.bar-track {
+  height: 9px;
+  background: var(--paper-subtle);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--pine), #4f7b67);
+}
+.budget-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* 08: Official Links */
+.official-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.ext-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--paper);
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 550;
+  text-decoration: none;
+  color: var(--pine);
+}
+.ext-link svg { width: 13px; height: 13px; stroke: currentColor; }
+
+/* 10: Interactive Pre-Booking Checklist */
+.checklist-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.check-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.check-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+}
+.check-card h3 { color: var(--pine); margin-bottom: 12px; font-size: 17px; }
+.check-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.check-list li {
+  margin-bottom: 9px;
+}
+.check-list li:last-child { margin-bottom: 0; }
+.check-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--ink-soft);
+  user-select: none;
+}
+.check-label input[type="checkbox"] {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  margin: 3px 0 0;
+  flex-shrink: 0;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 5px;
+  background: var(--bg);
+  cursor: pointer;
+  display: grid;
+  place-content: center;
+  transition: background .15s ease, border-color .15s ease;
+}
+.check-label input[type="checkbox"]::before {
+  content: "";
+  width: 10px;
+  height: 6px;
+  border-left: 2px solid #fffefb;
+  border-bottom: 2px solid #fffefb;
+  transform: rotate(-45deg) scale(0);
+  transform-origin: center;
+  transition: transform .14s ease;
+  margin-top: -1px;
+}
+.check-label input[type="checkbox"]:checked {
+  background: var(--pine);
+  border-color: var(--pine);
+}
+.check-label input[type="checkbox"]:checked::before {
+  transform: rotate(-45deg) scale(1);
+}
+.check-label input[type="checkbox"]:checked + span {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+/* 11: Sources & Credits */
+.sources {
+  columns: 2;
+  column-gap: 36px;
+  font-size: 13.5px;
+  padding-left: 20px;
+  margin: 12px 0 0;
+}
+.sources li {
+  break-inside: avoid;
+  margin: 0 0 10px;
+  color: var(--ink-soft);
+}
+.photo-credits {
+  margin-top: 18px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.photo-credits summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.photo-credits ul {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  columns: 2;
+  column-gap: 28px;
+}
+.photo-credits li { break-inside: avoid; margin-bottom: 5px; }
+
+footer {
+  border-top: 1px solid var(--line-strong);
+  padding-top: 22px;
+  margin-top: 48px;
+  color: var(--muted);
+  font-size: 12.5px;
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+footer p { margin: 0 0 6px; max-width: 780px; }
+
+/* Lightbox Modal */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(14, 20, 16, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s ease;
+}
+.lightbox.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.lightbox img {
+  max-width: min(1120px, 94vw);
+  max-height: 78vh;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  object-fit: contain;
+}
+.lightbox-caption {
+  margin-top: 14px;
+  color: #e9ece8;
+  font-size: 13.5px;
+  text-align: center;
+  max-width: 760px;
+}
+.lightbox-close {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* High-contrast Toast */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 26px;
+  transform: translate(-50%, 14px);
+  z-index: 110;
+  background: #fffefb;
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 12px 32px rgba(18, 28, 22, 0.22);
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 600;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s ease, transform .2s ease;
+}
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* Responsive */
+@media (max-width: 920px) {
+  .mtn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mtn-card:last-child { grid-column: span 2; }
+  .compass-result, .terrain-strip, .ethics-banner { grid-template-columns: 1fr; }
+  .ethics-intro { padding: 18px 20px 22px; }
+  .ethics-photo { aspect-ratio: 16 / 9; min-height: 0; }
+}
+@media (max-width: 680px) {
+  .hero { min-height: 430px; }
+  .hero-inner { padding: 64px 18px 32px; }
+  main { padding: 14px 16px 64px; }
+  section { margin: 38px 0; }
+  .mtn-grid, .route-grid, .callout-grid, .budget-bars, .check-grid, .seven-list {
+    grid-template-columns: 1fr;
+  }
+  .mtn-card:last-child { grid-column: auto; }
+  .sources, .photo-credits ul { columns: 1; }
+}
+@media print {
+  body { background: #fff; }
+  .subnav, .compass-box, .filter-bar, .action-btn, .lightbox, .toast { display: none !important; }
+  .hero { min-height: 0; background: #1e3128 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .hero-inner { padding: 28px 24px; }
+  main { padding: 16px; }
+  .mtn-card, .route-card, .callout-card, .table-wrap, .check-card { box-shadow: none; break-inside: avoid; }
+  a { color: inherit; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-media">
+    <img src="./assets/hero-kili.jpg" alt="乞力马扎罗火山口边缘日出，远眺冰川与锯齿状的 Mawenzi 峰" fetchpriority="high">
+  </div>
+  <div class="hero-inner">
+    <div class="eyebrow">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 20 10 6 15 14 18 10 22 20 3 20"/></svg>
+      East Africa · Alpine Trekking Field Guide
+    </div>
+    <h1>三座山，四种截然不同的东非山地体验</h1>
+    <p class="hero-lead">梅鲁山（Mount Meru）、肯尼亚山（Mount Kenya）与乞力马扎罗（Rongai / Northern Circuit）独立比较。这里不排“哪座最好”，而是把人流真相、荒野穿越感、高海拔适应节奏、准备窗口与当地背夫劳动保障摊开对比。</p>
+    <div class="hero-bottom">
+      <div class="meta-pills">
+        <span class="pill">规划基准：2027 年 1 月底出发</span>
+        <span class="pill">准备窗口：约 1 个月</span>
+        <span class="pill">国际机票参考：约 ¥8,000</span>
+        <span class="pill">中国大陆普通护照假设（行前复核）</span>
+      </div>
+      <span class="hero-caption">封面实景：乞力马扎罗 Kibo 火山口日出远眺冰川与 Mawenzi 峰</span>
+    </div>
+  </div>
+</header>
+
+<nav class="subnav" aria-label="章节快速导航">
+  <div class="subnav-inner">
+    <a href="#overview" class="active">01 三山总览</a>
+    <a href="#matrix">02 横向比较</a>
+    <a href="#routes">03 路线与海拔</a>
+    <a href="#crowds">04 人流与地貌</a>
+    <a href="#safety">05 高反与安全</a>
+    <a href="#ethics">06 背夫伦理核查</a>
+    <a href="#budget">07 费用与时间</a>
+    <a href="#visa">08 签证与黄热病</a>
+    <a href="#window">09 一月底可行性</a>
+    <a href="#checklist">10 行前核查单</a>
+    <a href="#sources">11 官方来源</a>
+  </div>
+</nav>
+
+<main>
+  <!-- 01 -->
+  <section id="overview">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Section 01</span>
+        <h2>一眼看懂三座山</h2>
+      </div>
+      <span class="small">标注海拔均为常规徒步可达目标点，非技术攀岩最高峰；点击任意照片可放大查看</span>
+    </div>
+
+    <div class="mtn-grid">
+      <article class="mtn-card">
+        <div class="mtn-photo" data-lightbox="./assets/meru-crater.jpg" data-caption="梅鲁山（Mount Meru）：从破火山口山脊俯瞰内部火山灰锥（Ash Cone）与马蹄形峭壁 · Photo: Galano / CC BY-SA 3.0">
+          <img src="./assets/meru-crater.jpg" alt="从梅鲁山顶山脊俯瞰马蹄形破火山口与火山灰锥" style="object-position: center 45%;">
+          <span class="country-chip">坦桑尼亚 · 阿鲁沙国家公园</span>
+        </div>
+        <div class="mtn-body">
+          <div class="mtn-title-row">
+            <h3>梅鲁山</h3>
+            <span class="mtn-en">Mount Meru</span>
+          </div>
+          <div class="mtn-elev">
+            <strong>4,566 m</strong>
+            <span>Socialist Peak</span>
+          </div>
+          <p>巨型马蹄形破火山口、内部火山灰锥（Ash Cone）、狭窄山脊与山地森林。典型 4 天往返游程，短促紧凑但冲顶日强度不低。</p>
+          <div class="mtn-facts">
+            <div><span>代表路线</span><b>Momella（4 天）</b></div>
+            <div><span>住宿形态</span><b>指定国家公园山屋</b></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="mtn-card">
+        <div class="mtn-photo" data-lightbox="./assets/kenya-peaks.jpg" data-caption="肯尼亚山核心峰群：左侧为徒步登顶点 Point Lenana（4,985m），右侧花岗岩尖峰为技术攀登峰 Nelion 与 Batian · Photo: Franco Pecchio / CC BY 2.0">
+          <img src="./assets/kenya-peaks.jpg" alt="肯尼亚山 Point Lenana 与右侧花岗岩尖峰 Nelion、Batian" style="object-position: center 36%;">
+          <span class="country-chip">肯尼亚 · 肯尼亚山国家公园</span>
+        </div>
+        <div class="mtn-body">
+          <div class="mtn-title-row">
+            <h3>肯尼亚山</h3>
+            <span class="mtn-en">Mount Kenya</span>
+          </div>
+          <div class="mtn-elev">
+            <strong>4,985 m</strong>
+            <span>Point Lenana（徒步峰）</span>
+          </div>
+          <p>冰蚀山谷、冰斗湖、巨型千里光与半边莲群落，直面花岗岩技术主峰。Sirimon 上、Chogoria 下，约 5–6 天跨山穿越。</p>
+          <div class="mtn-facts">
+            <div><span>代表路线</span><b>Sirimon–Chogoria（5–6 天）</b></div>
+            <div><span>住宿形态</span><b>山屋与帐篷营地混合</b></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="mtn-card">
+        <div class="mtn-photo" data-lightbox="./assets/kili-panorama.jpg" data-caption="乞力马扎罗 Kibo 主火山锥云海雪顶全景（最高点 Uhuru Peak 5,895m） · Photo: Muhammad Mahdi Karim / GFDL 1.2">
+          <img src="./assets/kili-panorama.jpg" alt="乞力马扎罗雪顶 Kibo 火山锥浮于云带之上" style="object-position: center 38%;">
+          <span class="country-chip">坦桑尼亚 · 乞力马扎罗国家公园</span>
+        </div>
+        <div class="mtn-body">
+          <div class="mtn-title-row">
+            <h3>乞力马扎罗</h3>
+            <span class="mtn-en">Kilimanjaro</span>
+          </div>
+          <div class="mtn-elev">
+            <strong>5,895 m</strong>
+            <span>Uhuru Peak（非洲最高点）</span>
+          </div>
+          <p>非洲大陆最高点，非技术性高海拔徒步但海拔暴露最高。Rongai 约 7 天北坡切入，Northern Circuit 约 8–9 天长线环绕适应。</p>
+          <div class="mtn-facts">
+            <div><span>比较路线</span><b>Rongai / Northern Circuit</b></div>
+            <div><span>住宿形态</span><b>全程帐篷营地为主</b></div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Interactive Decision Compass -->
+    <div class="compass-box" aria-label="诉求快速取舍">
+      <div class="compass-top">
+        <h3>按你的第一诉求快速收窄（联动下方对比表高亮）</h3>
+        <div class="chip-row" role="group" aria-label="核心诉求切换">
+          <button type="button" class="chip-btn" data-pick="kenya" aria-pressed="true">安静与荒野穿越感</button>
+          <button type="button" class="chip-btn" data-pick="rongai" aria-pressed="false">登非洲最高峰（均衡）</button>
+          <button type="button" class="chip-btn" data-pick="northern" aria-pressed="false">最高峰 + 最充分高反适应</button>
+          <button type="button" class="chip-btn" data-pick="meru" aria-pressed="false">假期最紧 + 火山口山脊</button>
+        </div>
+      </div>
+      <div class="compass-result" id="compass-panel">
+        <div>
+          <span class="compass-pick-tag" id="compass-tag">优先细看 · KENYA · 6 天版</span>
+          <h4 id="compass-title">肯尼亚山 Sirimon–Chogoria 跨山穿越</h4>
+          <p id="compass-desc">不执着于“非洲第一高度”头衔时，这条线在景观层次、跨山穿越感与清静度上非常突出：西侧 Sirimon 稳步爬升，东侧 Chogoria 下撤途经 Gorges Valley 峡谷与冰斗湖，视觉跨度极大。</p>
+        </div>
+        <div class="compass-tradeoff">
+          <b>核心取舍与底线</b>
+          <span id="compass-tradeoff">徒步登顶点为 Point Lenana（4,985m），主峰 Batian/Nelion 属技术攀岩；建议选 6 天版留出适应日，并提前确认 Chogoria 侧下撤四驱车接驳位置。</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="note">人流判断为路线层面的定性比较，并非统一口径的游客计数。节假日、月份、团队规模和营地容量都会影响实际体验——所谓“小众路线”不等于无人路线。</p>
+  </section>
+
+  <!-- 02 -->
+  <section id="matrix">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Section 02</span>
+        <h2>核心维度横向比较</h2>
+      </div>
+      <span class="small">首列固定，窄屏可左右滑动对比</span>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="比较维度筛选">
+      <button type="button" class="chip-btn matrix-filter" data-cat="all" aria-pressed="true">全部维度（13）</button>
+      <button type="button" class="chip-btn matrix-filter" data-cat="route" aria-pressed="false">路线与挑战</button>
+      <button type="button" class="chip-btn matrix-filter" data-cat="scenery" aria-pressed="false">地貌与人流</button>
+      <button type="button" class="chip-btn matrix-filter" data-cat="ops" aria-pressed="false">后勤与伦理</button>
+    </div>
+
+    <div class="table-wrap">
+      <table id="compare-table">
+        <thead>
+          <tr>
+            <th>维度</th>
+            <th data-col="meru">梅鲁山 · Momella</th>
+            <th data-col="kenya" class="is-highlighted">肯尼亚山 · Sirimon–Chogoria</th>
+            <th data-col="rongai">乞力马扎罗 · Rongai</th>
+            <th data-col="northern">乞力马扎罗 · Northern Circuit</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-cat="route"><td>国家 / 区域</td><td data-col="meru">坦桑尼亚，阿鲁沙国家公园</td><td data-col="kenya" class="is-highlighted">肯尼亚，肯尼亚山国家公园</td><td data-col="rongai">坦桑尼亚，乞力马扎罗国家公园</td><td data-col="northern">坦桑尼亚，乞力马扎罗国家公园</td></tr>
+          <tr data-cat="route"><td>徒步目标点</td><td data-col="meru">Socialist Peak，4,566m</td><td data-col="kenya" class="is-highlighted">Point Lenana，4,985m</td><td data-col="rongai">Uhuru Peak，5,895m</td><td data-col="northern">Uhuru Peak，5,895m</td></tr>
+          <tr data-cat="route"><td>常见山上天数</td><td data-col="meru">4 天（建议不压缩为 3 天）</td><td data-col="kenya" class="is-highlighted">5–6 天（优先 6 天）</td><td data-col="rongai">7 天左右</td><td data-col="northern">8–9 天左右</td></tr>
+          <tr data-cat="route"><td>路线形态</td><td data-col="meru">同一路线往返</td><td data-col="kenya" class="is-highlighted">跨山穿越：Sirimon 上、Chogoria 下</td><td data-col="rongai">北侧上山，通常经 Marangu 方向下山</td><td data-col="northern">西侧入山，大环线绕行北坡后汇合登顶</td></tr>
+          <tr data-cat="scenery"><td>人流 / 安静感</td><td data-col="meru">总体较少；单一主登顶线，山屋共享</td><td data-col="kenya" class="is-highlighted">整体相对少；Chogoria 侧荒野感强</td><td data-col="rongai">前半段相对安静；后段与其他路线汇合</td><td data-col="northern">前中段通常较安静；登顶区仍会汇流</td></tr>
+          <tr data-cat="route"><td>主要挑战</td><td data-col="meru">冲顶日极长、火山口山脊局部暴露、海拔</td><td data-col="kenya" class="is-highlighted">海拔近五千、连续爬升、碎石岩坡与长穿越</td><td data-col="rongai">海拔适应、漫长冲顶夜、低温与干燥风沙</td><td data-col="northern">超高海拔暴露、长距离、多日连续露营负荷</td></tr>
+          <tr data-cat="route"><td>技术要求</td><td data-col="meru">徒步为主；局部岩石需手脚辅助，无需绳索</td><td data-col="kenya" class="is-highlighted">Point Lenana 徒步可达；Batian / Nelion 属技术攀登</td><td data-col="rongai">常规登顶为非技术性高海拔徒步</td><td data-col="northern">常规登顶为非技术性高海拔徒步</td></tr>
+          <tr data-cat="scenery"><td>地貌亮点</td><td data-col="meru">马蹄形火山口、Ash Cone、山地雨林、窄脊</td><td data-col="kenya" class="is-highlighted">冰斗湖、Gorges 峡谷、巨型高山植物、花岗岩峰群</td><td data-col="rongai">北侧旱坡视野、Mawenzi 锯齿峰群、高山荒漠</td><td data-col="northern">五重生态带、Shira 高原、北坡荒原、Kibo 雪顶</td></tr>
+          <tr data-cat="ops"><td>住宿条件</td><td data-col="meru">指定固定山屋（Miriakamba、Saddle）</td><td data-col="kenya" class="is-highlighted">山屋与露营混合，视运营商和具体营地安排</td><td data-col="rongai">主要为帐篷营地（下撤经山屋区仍驻帐篷）</td><td data-col="northern">全程帐篷营地</td></tr>
+          <tr data-cat="ops"><td>后勤团队</td><td data-col="meru">向导、武装护林员（必配）、背夫 / 厨师</td><td data-col="kenya" class="is-highlighted">向导、背夫、厨师，按行程配置</td><td data-col="rongai">向导、背夫、厨师、营地后勤团队</td><td data-col="northern">向导、背夫、厨师、营地后勤团队</td></tr>
+          <tr data-cat="ops"><td>伦理核查线索</td><td data-col="meru">逐家索取书面工资、负重与保险；公开第三方监督少</td><td data-col="kenya" class="is-highlighted">核实本地背夫协会合作、18kg 负重上限与医疗保障</td><td data-col="rongai">优先筛查 KPAP 官方合作运营商名单与现场称重机制</td><td data-col="northern">优先筛查 KPAP 官方合作运营商名单与现场称重机制</td></tr>
+          <tr data-cat="ops"><td>总假期效率</td><td data-col="meru">山上最短（4 天），总行程仍需预留 7–9 天</td><td data-col="kenya" class="is-highlighted">均衡；山上 5–6 天，总行程约 8–10 天</td><td data-col="rongai">中等偏长；总行程约 10–12 天</td><td data-col="northern">最长；总行程约 12–14 天，准备与休假成本最高</td></tr>
+          <tr data-cat="scenery"><td>核心取舍总结</td><td data-col="meru">天数短、火山口震撼；绝对海拔低于另两座</td><td data-col="kenya" class="is-highlighted">穿越感与地貌丰富度极佳；非“非洲最高峰”</td><td data-col="rongai">能登非洲之巅且避开南坡拥堵；冲顶段仍汇流</td><td data-col="northern">最高峰 + 最稳海拔适应曲线；预算与假期门槛最高</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section id="routes">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Section 03</span>
+        <h2>四条路线拆解与海拔适应节奏</h2>
+      </div>
+      <span class="small">营地海拔与天数为经典行程参考，签约前须逐日核对运营商海拔表</span>
+    </div>
+
+    <!-- Data-Driven SVG Elevation Profile -->
+    <div class="elev-panel">
+      <div class="elev-header">
+        <h3>逐日营地睡眠海拔与冲顶高度对比（单位：米）</h3>
+        <div class="elev-legend" role="group" aria-label="切换海拔曲线高亮">
+          <button type="button" class="legend-item" data-line="all" aria-pressed="true">全部叠看</button>
+          <button type="button" class="legend-item" data-line="meru" aria-pressed="false"><span class="legend-dot" style="background:#b06330"></span>梅鲁山 4D</button>
+          <button type="button" class="legend-item" data-line="kenya" aria-pressed="false"><span class="legend-dot" style="background:#276749"></span>肯尼亚山 6D</button>
+          <button type="button" class="legend-item" data-line="rongai" aria-pressed="false"><span class="legend-dot" style="background:#3b6e8c"></span>Rongai 7D</button>
+          <button type="button" class="legend-item" data-line="northern" aria-pressed="false"><span class="legend-dot" style="background:#6b4c7a"></span>Northern Circuit 9D</button>
+        </div>
+      </div>
+
+      <div class="elev-svg-wrap">
+        <svg viewBox="0 0 820 265" role="img" aria-label="四条路线逐日海拔剖面折线图">
+          <!-- Horizontal altitude grid: 1000m to 6000m -->
+          <g stroke="rgba(27,36,29,0.09)" stroke-width="1">
+            <line x1="58" y1="24" x2="795" y2="24"/>
+            <line x1="58" y1="62" x2="795" y2="62"/>
+            <line x1="58" y1="100" x2="795" y2="100" stroke-dasharray="4 4" stroke="rgba(150,84,43,0.28)"/>
+            <line x1="58" y1="138" x2="795" y2="138"/>
+            <line x1="58" y1="176" x2="795" y2="176"/>
+            <line x1="58" y1="214" x2="795" y2="214"/>
+          </g>
+          <g fill="#5f6b61" font-size="11" font-family="-apple-system,BlinkMacSystemFont,sans-serif">
+            <text x="8" y="28">6,000m</text>
+            <text x="8" y="66">5,000m</text>
+            <text x="8" y="104" fill="#96542b">4,000m</text>
+            <text x="8" y="142">3,000m</text>
+            <text x="8" y="180">2,000m</text>
+            <text x="8" y="218">1,000m</text>
+            <text x="64" y="244">起点</text>
+            <text x="145" y="244">D1</text>
+            <text x="226" y="244">D2</text>
+            <text x="307" y="244">D3</text>
+            <text x="388" y="244">D4</text>
+            <text x="469" y="244">D5</text>
+            <text x="550" y="244">D6</text>
+            <text x="631" y="244">D7</text>
+            <text x="712" y="244">D8</text>
+            <text x="778" y="244">D9</text>
+            <text x="595" y="95" fill="#96542b" font-size="10.5">4,000m+ 高反敏感区（注意爬高睡低）</text>
+          </g>
+
+          <!-- y = 214 - ((elev - 1000) / 5000) * 190 ; x = 70 + day * 80 -->
+          <!-- Northern Circuit 9D: Start 2100(172), D1 2785(146), D2 3505(119), D3 3900(104), D4 4200->4020(99), D5 4020(99), D6 3870(105), D7 4750(71.5), D8 Summit 5895(28)->3100(134), D9 1640(190) -->
+          <g class="elev-series" data-series="northern" stroke="#6b4c7a" fill="#6b4c7a">
+            <polyline fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"
+              points="70,172 150,146 230,119 310,104 390,99 470,99 550,105 630,71.5 710,28 790,190"/>
+            <circle cx="390" cy="99" r="3.5"/><circle cx="470" cy="99" r="3.5"/><circle cx="550" cy="105" r="3.5"/>
+            <circle cx="710" cy="28" r="4.8"/>
+            <text x="655" y="20" font-size="11" font-weight="650" stroke="none">Uhuru 5,895m (NC)</text>
+          </g>
+
+          <!-- Rongai 7D: Start 1950(178), D1 2650(151), D2 3450(121), D3 3600(115), D4 4330(87.5), D5 4330 adapt(87.5), D6 4700(73.4), D6.7 Summit 5895(28) -> D7 1860(181) -->
+          <g class="elev-series" data-series="rongai" stroke="#3b6e8c" fill="#3b6e8c">
+            <polyline fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"
+              points="70,178 150,151 230,121 310,115 390,87.5 470,87.5 550,73.4 600,28 630,181"/>
+            <circle cx="390" cy="87.5" r="3.5"/><circle cx="470" cy="87.5" r="3.5"/><circle cx="600" cy="28" r="4.8"/>
+            <text x="518" y="22" font-size="11" font-weight="650" stroke="none">Uhuru 5,895m (Rongai)</text>
+          </g>
+
+          <!-- Mount Kenya 6D: Start 2650(151), D1 3300(126.6), D2 4200(92.4), D3 4200 adapt(92.4), D4 Lenana 4985(62.6)->4300(88.6), D5 3450(121), D6 2950(140) -->
+          <g class="elev-series" data-series="kenya" stroke="#276749" fill="#276749">
+            <polyline fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"
+              points="70,151 150,126.6 230,92.4 310,92.4 365,62.6 390,88.6 470,121 550,140"/>
+            <circle cx="230" cy="92.4" r="3.5"/><circle cx="310" cy="92.4" r="3.5"/><circle cx="365" cy="62.6" r="4.8"/>
+            <text x="315" y="54" font-size="11" font-weight="650" stroke="none">Point Lenana 4,985m</text>
+          </g>
+
+          <!-- Mount Meru 4D: Start 1500(195), D1 2514(156.5), D2 3570(116.3), D3 Summit 4566(78.5)->2514(156.5), D4 1500(195) -->
+          <g class="elev-series" data-series="meru" stroke="#b06330" fill="#b06330">
+            <polyline fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"
+              points="70,195 150,156.5 230,116.3 285,78.5 310,156.5 390,195"/>
+            <circle cx="230" cy="116.3" r="3.5"/><circle cx="285" cy="78.5" r="4.8"/>
+            <text x="194" y="72" font-size="11" font-weight="650" stroke="none">Socialist 4,566m</text>
+          </g>
+        </svg>
+      </div>
+      <div class="elev-caption">
+        <span>解读要点：Northern Circuit 在 3,800–4,200m 区间停留 4 晚充分适应；梅鲁山虽然仅 4 天，但从 1,500m 直推 4,566m 单日爬升斜率并不温和。</span>
+        <span>点击右上角图例可单独检视某一条路线</span>
+      </div>
+    </div>
+
+    <div class="route-grid">
+      <!-- Meru -->
+      <article class="route-card">
+        <div class="route-photo" data-lightbox="./assets/meru-ashcone.jpg" data-caption="梅鲁山破火山口与火山灰锥近景（Momella 路线核心景观） · Photo: Christoph Buser / CC BY-SA 3.0">
+          <img src="./assets/meru-ashcone.jpg" alt="梅鲁山破火山口内锥近景" style="object-position: center 48%;">
+          <div class="route-badge-bar">
+            <span class="route-tag">TANZANIA · 4 DAYS</span>
+            <span class="route-peak-tag">4,566 m</span>
+          </div>
+        </div>
+        <div class="route-body">
+          <h3>梅鲁山 · Momella 往返线</h3>
+          <div class="route-fit">适合假期紧凑、偏爱原始火山地貌与窄脊视野的人</div>
+          <ul class="route-steps">
+            <li><b>D1</b>Momella Gate (1,500m) → 穿过山地森林与野生动物活动区 → Miriakamba Hut (2,514m)</li>
+            <li><b>D2</b>陡升至 Saddle Hut (3,570m)，下午轻装适应性登顶 Little Meru (3,820m)</li>
+            <li><b>D3</b>凌晨沿暴露火山口窄脊经 Rhino Point 冲顶 Socialist Peak (4,566m)，下撤回山屋</li>
+            <li><b>D4</b>下撤返回 Momella Gate，出阿鲁沙国家公园</li>
+          </ul>
+          <div class="route-caution"><b>关键留意：</b>冲顶日往返时间极长且山脊有局部暴露感；全程按园区规定须由持枪护林员随行防范水牛等野生动物。</div>
+        </div>
+      </article>
+
+      <!-- Mount Kenya -->
+      <article class="route-card">
+        <div class="route-photo" data-lightbox="./assets/kenya-chogoria.jpg" data-caption="肯尼亚山 Chogoria 侧 Gorges Valley 冰蚀峡谷远眺主峰群 · Photo: Mehmet Karatay / CC BY-SA 3.0">
+          <img src="./assets/kenya-chogoria.jpg" alt="肯尼亚山 Chogoria 路线 Gorges Valley 峡谷远眺主峰" style="object-position: center 35%;">
+          <div class="route-badge-bar">
+            <span class="route-tag">KENYA · 5–6 DAYS</span>
+            <span class="route-peak-tag">4,985 m</span>
+          </div>
+        </div>
+        <div class="route-body">
+          <h3>肯尼亚山 · Sirimon 上 / Chogoria 下穿越线</h3>
+          <div class="route-fit">适合看重跨山穿越体验、冰斗湖峡谷地貌与低密度人群的人</div>
+          <ul class="route-steps">
+            <li><b>D1</b>Sirimon Gate (2,650m) → 森林带缓升至 Old Moses Camp (3,300m)</li>
+            <li><b>D2</b>穿越 Mackinder Valley 巨型植物带 → Shipton’s Camp (4,200m)</li>
+            <li><b>D3</b>Shipton 营地休整与适应性爬升（强烈建议保留此日，勿盲目压成 5 天）</li>
+            <li><b>D4</b>凌晨冲顶 Point Lenana (4,985m) 看日出，翻越山脊向东侧 Hall Tarns / Minto’s 下撤</li>
+            <li><b>D5–6</b>俯瞰 Gorges Valley 与 Lake Michaelson，经 Chogoria 森林接驳四驱车出山</li>
+          </ul>
+          <div class="route-caution"><b>关键留意：</b>5 天紧凑版高反率明显上升；签约前务必确认 Chogoria 泥泞林道四驱车接驳点位置（少走或需多走数公里公路）。</div>
+        </div>
+      </article>
+
+      <!-- Rongai -->
+      <article class="route-card">
+        <div class="route-photo" data-lightbox="./assets/kili-rongai-mawenzi.jpg" data-caption="乞力马扎罗 Rongai 路线核心地标：锯齿状的 Mawenzi 次峰群与北坡旱原 · Photo: Christoph Strässler / CC BY-SA 2.0">
+          <img src="./assets/kili-rongai-mawenzi.jpg" alt="乞力马扎罗 Mawenzi 锯齿岩峰与高山荒漠" style="object-position: center 38%;">
+          <div class="route-badge-bar">
+            <span class="route-tag">TANZANIA · ~7 DAYS</span>
+            <span class="route-peak-tag">5,895 m</span>
+          </div>
+        </div>
+        <div class="route-body">
+          <h3>乞力马扎罗 · Rongai 北坡线</h3>
+          <div class="route-fit">适合目标锁定非洲最高峰、又想避开南坡热门线上山拥挤的人</div>
+          <ul class="route-steps">
+            <li><b>D1–2</b>肯坦边境侧 Rongai Gate (1,950m) → Simba Camp (2,650m) → Second Cave (3,450m)</li>
+            <li><b>D3–4</b>Kikelewa Camp (3,600m) → 攀升至 Mawenzi 锯齿峰下的高山冰斗湖 Mawenzi Tarn (4,330m)</li>
+            <li><b>D5</b>Mawenzi Tarn 适应性爬升与休整（7 天版的核心安全垫）</li>
+            <li><b>D6</b>横切开阔的 Saddle 高山鞍部荒漠 → Kibo Hut (4,700m) 早睡备战</li>
+            <li><b>D7</b>午夜出发经 Gilman’s Point 登顶 Uhuru Peak (5,895m)，沿南东侧 Marangu 线大幅下撤</li>
+          </ul>
+          <div class="route-caution"><b>关键留意：</b>不同运营商对“6 天 / 7 天”是否含抵离莫希酒店日的口径不一；务必确认山上有完整 7 天且含 Mawenzi Tarn 适应日。</div>
+        </div>
+      </article>
+
+      <!-- Northern Circuit -->
+      <article class="route-card">
+        <div class="route-photo" data-lightbox="./assets/kili-uhuru.jpg" data-caption="乞力马扎罗顶峰雪脊通往非洲最高点 Uhuru Peak（5,895m）路牌 · Wikimedia Commons / CC BY-SA 3.0">
+          <img src="./assets/kili-uhuru.jpg" alt="乞力马扎罗 Uhuru Peak 5895m 积雪顶峰山脊与登山者" style="object-position: center 26%;">
+          <div class="route-badge-bar">
+            <span class="route-tag">TANZANIA · 8–9 DAYS</span>
+            <span class="route-peak-tag">5,895 m</span>
+          </div>
+        </div>
+        <div class="route-body">
+          <h3>乞力马扎罗 · Northern Circuit 北环大线</h3>
+          <div class="route-fit">适合把“最高峰把握度与渐进海拔适应”放在首位、假期充裕的人</div>
+          <ul class="route-steps">
+            <li><b>D1–3</b>西侧 Londorossi 入山，借道 Lemosho 前段穿越雨林并横跨辽阔的 Shira 高原 (3,505m–3,900m)</li>
+            <li><b>D4–6</b>自 Moir Hut 转向鲜有人至的北坡腹地（Buffalo Camp → Third Cave），在 3,800–4,050m 连续多晚适应</li>
+            <li><b>D7</b>缓升至清静的 School Hut (4,750m)，避开 Barafu 主大本营的部分嘈杂</li>
+            <li><b>D8–9</b>凌晨冲顶 Uhuru Peak (5,895m)，随后经南坡 Mweka 路线分两日下撤出园</li>
+          </ul>
+          <div class="route-caution"><b>关键留意：</b>所有乞力马扎罗路线中最长、后勤成本最高；北坡中段非常幽静，但冲顶凌晨汇入火山口边缘后仍会遇到其他路线队伍。</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 04 -->
+  <section id="crowds">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Section 04</span>
+        <h2>地貌切片与“人少”的真实含义</h2>
+      </div>
+      <span class="small">拒绝编造“拥挤度打分”，按路段拆解真实体感</span>
+    </div>
+
+    <div class="terrain-strip">
+      <figure class="terrain-card" style="margin:0">
+        <div class="terrain-photo" data-lightbox="./assets/kenya-temple.jpg" data-caption="肯尼亚山 Chogoria 侧：从 The Temple 悬崖俯瞰深邃的冰斗湖 Lake Michaelson · Photo: Mehmet Karatay / CC BY-SA 3.0">
+          <img src="./assets/kenya-temple.jpg" alt="从肯尼亚山 The Temple 岩壁俯瞰冰斗湖 Lake Michaelson" style="object-position: center 8%;">
+        </div>
+        <figcaption class="terrain-caption">
+          <b>冰川遗迹峡谷 · 肯尼亚山 Chogoria 侧</b>
+          不同于圆锥形火山漫长的碎石坡，肯尼亚山保留了第四纪冰川切割出的垂直岩壁（The Temple）与深谷冰斗湖（Lake Michaelson），空间开阔感让零星队伍被自然稀释。
+        </figcaption>
+      </figure>
+
+      <figure class="terrain-card" style="margin:0">
+        <div class="terrain-photo" data-lightbox="./assets/kenya-flora.jpg" data-caption="东非赤道高山特有的巨型莲座植物（Lobelia gregoriana，摄于约 4,300m 高山沼泽带） · Photo: Dwergenpaartje / CC BY-SA 4.0">
+          <img src="./assets/kenya-flora.jpg" alt="东非高山荒原特有的巨型半边莲莲座植物" style="object-position: center 50%;">
+        </div>
+        <figcaption class="terrain-caption">
+          <b>赤道异星植物带 · 3,500m–4,300m 高山荒原</b>
+          昼夜“夏冬交替”的赤道高山气候孕育了巨型半边莲（Giant Lobelia）与巨型千里光（Dendrosenecio）。肯尼亚山 Mackinder 山谷与乞力马扎罗 Shira / Mawenzi 一带尤为典型。
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="callout-grid">
+      <article class="callout-card">
+        <h3>肯尼亚山 <span>总体登山规模较小</span></h3>
+        <p>Sirimon 与 Chogoria 都是成熟路线，并非无人荒野；但全山年接待量远小于乞力马扎罗。尤其翻过分水岭进入 Chogoria 侧山谷、湖泊与峡谷后，最容易获得开阔、远离大部队的山野探索感（Shipton 主营地旺季仍会有多支队伍）。</p>
+      </article>
+      <article class="callout-card">
+        <h3>乞力马扎罗 · Rongai <span>前半程避堵，后段汇流</span></h3>
+        <p>从靠近肯尼亚边境的北坡上山，前四天通常比南坡热门的 Machame / Marangu 清静得多；但抵达 Kibo 大本营及冲顶夜上火山口边缘后，仍会与其他路线人流汇合。它解决的是“上山全程排长队”，不是“独享顶峰”。</p>
+      </article>
+      <article class="callout-card">
+        <h3>乞力马扎罗 · Northern Circuit <span>北坡漫长偏远</span></h3>
+        <p>8–9 天的门槛筛掉了大量赶时间的团队，绕行北坡的三天营地密度极低。但它依然是高度商业化组织的国家公园徒步线，起止段（Lemosho 西侧入口与 Mweka 下撤道）以及 Uhuru 顶峰路牌处不会保证私密。</p>
+      </article>
+      <article class="callout-card">
+        <h3>梅鲁山 · Momella <span>人流总量小，但动线单一</span></h3>
+        <p>整体攀登人数远少于隔壁乞力马扎罗，但全山仅此一条官方往返路线，所有人共用 Miriakamba 与 Saddle 两座山屋，且必须服从国家公园护林员编组陪同——人少不代表可自由改线或独自行动。</p>
+      </article>
+    </div>
+
+    <p class="note">四条路线不存在同一季节、同一统计口径的公开逐日人流数据，因此本指南不编造“拥挤指数”。订团时直接问运营商三件事更有效：① 同日预计出发队伍数；② 目标营地/山屋当晚是否接近满员；③ 冲顶夜能否提前或错峰 45–60 分钟出发。</p>
+  </section>
+
+  <!-- 05 -->
+  <section id="safety">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Section 05</span>
+        <h2>高海拔与安全：不能只拿平地体能衡量</h2>
+      </div>
+      <span class="small">急性高山病（AMS）与平地马拉松/健身水平无直接免疫关系</span>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>风险与防线</th>
+            <th>梅鲁山（4,566m）</th>
+            <th>肯尼亚山（4,985m）</th>
+            <th>乞力马扎罗（5,895m）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>海拔暴露等级</td>
+            <td>超过 4,500m，已处于急性高山病高发区间，不可因仅 4 天而轻视</td>
+            <td>逼近 5,000m，且 Shipton 营地（4,200m）海拔上升较快</td>
+            <td>逼近 6,000m 极高海拔门槛，含氧量约为海平面一半，暴露风险最高</td>
+          </tr>
+          <tr>
+            <td>合理适应排期</td>
+            <td>坚持标准 4 天，D2 下午慢走 Little Meru 做“爬高睡低”，不压成 3 天</td>
+            <td>优先选 6 天跨山版，在 4,200m 留出完整适应日后再冲顶</td>
+            <td>优先 7 天 Rongai 或 8–9 天 Northern Circuit，绝不为省几百美元砍适应日</td>
+          </tr>
+          <tr>
+            <td>地形与环境风险</td>
+            <td>漫长冲顶夜、Rhino Point 至顶峰局部岩石窄脊暴露、低温大风、林区野生动物</td>
+            <td>高反、凌晨结冰碎石坡、山区天气骤变、东侧下撤路途遥远</td>
+            <td>严重高反（HAPE/HACE）、冲顶夜极寒失温、超长下撤（单日降幅超 2,500m）膝盖与体能透支</td>
+          </tr>
+          <tr>
+            <td>预订前安全底线</td>
+            <td colspan="3">签约前书面确认：① 主向导急救资质（如 WFR）与每日早晚血氧 + 路易斯湖高反评分监测；② 明确的强制下撤阈值与单独陪护下撤人手；③ 随队医用氧气瓶配置（应急下撤用，非拿来硬顶登顶）；④ 担架/车辆/直升机救援响应边界与你的高海拔救援保险（须明确覆盖至 6,000m 徒步）衔接流程。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="note">本页不构成医疗建议。既往高海拔反应史、心肺基础状况、预防性用药（如乙酰唑胺 Acetazolamide 禁忌与剂量）请于出发前咨询旅行医学门诊。一旦出现持续剧烈头痛、静息呼吸困难、步态不稳（共济失调）或意识模糊，唯一正确动作是立即下撤。</p>
+  </section>
+
+  <!-- 06 -->
+  <section id="ethics">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Section 06</span>
+        <h2>当地劳动与背夫伦理核查</h2>
+      </div>
+      <span class="small">雇佣背夫本身不是剥削，压低报价转嫁给超重与欠薪才是问题根源</span>
+    </div>
+
+    <div class="ethics-banner">
+      <div class="ethics-photo" data-lightbox="./assets/porters-camp.jpg" data-caption="乞力马扎罗高海拔营地的向导与背夫团队 · Photo: FokshaAnatolii / CC BY-SA 4.0">
+        <img src="./assets/porters-camp.jpg" alt="乞力马扎罗高海拔营地聚集歌唱的当地背夫与向导团队">
+      </div>
+      <div class="ethics-intro">
+        <h3>价格异常低廉的团费，往往克扣在背夫身上</h3>
+        <p>东非商业徒步高度依赖当地向导、厨师与背夫团队。负责任的预订不是“不雇当地人”，而是核实运营商是否按时足额发放基础工资（而非逼背夫只靠小费维生）、严格执行负重上限、配齐防寒防水装备、提供全员每日三餐与帐篷铺位，以及当队员或背夫生病时是否有真实医疗保障。</p>
+        <p class="small">乞力马扎罗拥有独立非营利监督项目 KPAP（Kilimanjaro Porters Assistance Project），是筛查坦桑尼亚运营商最直接的公开抓手；同一家 KPAP 认证公司经营梅鲁山时，也可要求其承诺执行同等背夫待遇标准。</p>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>核查项</th>
+            <th>梅鲁山</th>
+            <th>肯尼亚山</th>
+            <th>乞力马扎罗</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>第三方监督线索</td>
+            <td>公开独立审计较少；若选乞力马扎罗同源 KPAP 合作社，要求书面确认梅鲁线同标执行</td>
+            <td>部分合规运营商与本地背夫工会/协会合作并公开福利章程；需核实当次实际排班来源</td>
+            <td>直接查询 <a href="https://www.kilimanjaro-porters.org/" target="_blank" rel="noopener">KPAP 官方当前合作名单</a>，合作社每团接受独立检查员核查</td>
+          </tr>
+          <tr>
+            <td>单人负重上限</td>
+            <td>拒绝模糊承诺；问清背夫总负重是否已包含公用食物、厨具及其个人睡袋衣物</td>
+            <td>多家负责任运营商执行 18kg 上限；注意园区法定上限不等同于人道合理负重</td>
+            <td>KPAP 标准为背夫背负公司/客人交托物资上限 20kg（入园处及营地实称）</td>
+          </tr>
+          <tr>
+            <td>基础工资与小费</td>
+            <td>要求列明基础日薪金额、发放时间，确认基础工资独立于客人小费</td>
+            <td>索取薪资标准与透明的集体小费公示办法（避免包工头层层抽成）</td>
+            <td>即使在 KPAP 名单内，行前也确认建议小费区间与山脚公开直接发放流程</td>
+          </tr>
+          <tr>
+            <td>员工保险与食宿</td>
+            <td>确认背夫与向导均纳入意外与高山医疗救援保障</td>
+            <td>确认恶劣天气下背夫是否有合格防雨帐篷、睡垫与热食配额</td>
+            <td>区分“游客救援险”与“员工工伤医疗险”，确认患病背夫下撤照护与工资不克扣</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="inquiry-card">
+      <div class="inquiry-head">
+        <h3>行前统一发给运营商的 7 项书面核查清单</h3>
+        <button type="button" class="action-btn" id="copy-email-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          复制英文询盘邮件模板
+        </button>
+      </div>
+      <ol class="seven-list">
+        <li>背夫实际单人最高负重是多少公斤？是否在起点和营地当场称重？</li>
+        <li>背夫、厨师、向导的基础日薪分别是多少？何时以何种方式发放？</li>
+        <li>小费建议标准与分配机制是否公开透明（直接发到每位员工手中）？</li>
+        <li>全体山上员工是否享有意外、高山病医疗与紧急下撤保险？</li>
+        <li>防寒服、登山鞋、雨具与低温睡袋由谁提供？临时雇员缺装备如何补齐？</li>
+        <li>背夫每日三餐热食、安全饮水与夜间专用保暖帐篷如何保障？</li>
+        <li>员工是否有权拒绝超重行李或不安全指令而不受扣薪处罚？</li>
+      </ol>
+      <details class="email-drawer">
+        <summary>展开查看英文询盘邮件原文（可直接粘贴发送给坦桑/肯尼亚旅行社）</summary>
+        <pre id="email-template">Subject: Pre-booking Inquiry – Route Itinerary, Altitude Safety &amp; Crew Welfare Policy (Late Jan 2027)
+
+Hello Team,
+
+I am planning a trek in late January 2027 and comparing operators. Before confirming a booking, could you please share your written policy and specific details on the following points?
+
+1. Daily Itinerary &amp; Safety: Day-by-day camp elevations, acclimatization days, guide-to-hiker ratio, wilderness medical certification (e.g., WFR), pulse oximeter checks, emergency oxygen, and evacuation protocol.
+2. Maximum Porter Load: What is the strict weight limit per porter (excluding/including their personal gear), and how is luggage weighed at the gate and camps?
+3. Fair Wages: What is the base daily wage for porters, cooks, and guides, and when/how is it paid independently of tips?
+4. Transparent Tipping: How are tips distributed so that every crew member receives their full share directly?
+5. Crew Insurance &amp; Medical Care: Are all porters and guides covered by accident and medical/evacuation insurance if they fall ill on the mountain?
+6. Gear, Shelter &amp; Meals: How do you ensure every porter has proper cold-weather footwear, rain gear, sleeping bags, dedicated sleeping tents, and three nutritious meals a day?
+7. Worker Protection: Can crew members refuse overweight loads or unsafe conditions without penalty? (If applicable, please also confirm your current KPAP Partner status.)
+
+Thank you for your transparency—I look forward to your itemized quote and written policy.
+
+Best regards</pre>
+      </details>
+    </div>
+  </section>
+
+  <!-- 07 -->
+  <section id="budget">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Section 07</span>
+        <h2>费用与时间：预算规划口径</h2>
+      </div>
+      <span class="small">山上套餐价受团队人数、公园门票税费、营地规格与员工配比影响显著</span>
+    </div>
+
+    <div class="budget-bars" aria-label="四条路线山上套餐预算与总假期跨度">
+      <div class="budget-item">
+        <div class="budget-item-top"><b>梅鲁山 Momella（4 天）</b><span>USD 950 – 1,300</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width: 48%"></div></div>
+        <div class="budget-meta"><span>山上 4 天 · 建议总旅行预留 7–9 天</span><span>机票参考 ¥8,000 另计</span></div>
+      </div>
+      <div class="budget-item">
+        <div class="budget-item-top"><b>肯尼亚山 Sirimon–Chogoria（5–6 天）</b><span>USD 850 – 1,400</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width: 52%"></div></div>
+        <div class="budget-meta"><span>山上 5–6 天 · 建议总旅行预留 8–10 天</span><span>机票参考 ¥8,000 另计</span></div>
+      </div>
+      <div class="budget-item">
+        <div class="budget-item-top"><b>乞力马扎罗 Rongai（7 天）</b><span>USD 1,650 – 2,000</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width: 76%"></div></div>
+        <div class="budget-meta"><span>山上 7 天 · 建议总旅行预留 10–12 天</span><span>国家公园税费占比高</span></div>
+      </div>
+      <div class="budget-item">
+        <div class="budget-item-top"><b>乞力马扎罗 Northern Circuit（8–9 天）</b><span>USD 1,950 – 2,500+</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width: 96%"></div></div>
+        <div class="budget-meta"><span>山上 8–9 天 · 建议总旅行预留 12–14 天</span><span>长线营地后勤成本最高</span></div>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>路线方案</th>
+            <th>山上套餐估算（不含国际机票）</th>
+            <th>建议总假期（含国际往返与缓冲）</th>
+            <th>须单独核算的常见额外支出</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>梅鲁山 4 天</td>
+            <td>约 USD 950–1,300</td>
+            <td>约 7–9 天</td>
+            <td>国际机票（约 ¥8,000 基准）、坦桑尼亚签证、阿鲁沙前后住宿、机场接送、团队小费、个人装备租赁与高海拔保险</td>
+          </tr>
+          <tr>
+            <td>肯尼亚山 5–6 天</td>
+            <td>约 USD 850–1,400</td>
+            <td>约 8–10 天</td>
+            <td>国际机票、肯尼亚 eTA、内罗毕/南유基住宿、山脚四驱车接驳（务必确认是否含在报价内）、团队小费、装备与保险</td>
+          </tr>
+          <tr>
+            <td>乞力马扎罗 Rongai 7 天</td>
+            <td>约 USD 1,650–2,000</td>
+            <td>约 10–12 天</td>
+            <td>国际机票、坦桑尼亚签证、莫希/阿鲁沙住宿、远途北坡进山交通附加费、团队小费（通常 USD 200–300+）、装备与保险</td>
+          </tr>
+          <tr>
+            <td>Northern Circuit 8–9 天</td>
+            <td>约 USD 1,950–2,500+</td>
+            <td>约 12–14 天</td>
+            <td>国际机票、坦桑尼亚签证、莫希住宿、多日公园门票/露营税（已占套餐大头，核实是否含 18% VAT）、团队小费、装备与保险</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small" style="margin-top:10px">注：乞力马扎罗国家公园官方每日保护费、露营费与救援费本身就很高（7–9 天仅官方规费即达近千美元），因此远低于成本线的报价几乎必然意味着偷逃规费或克扣背夫薪资。</p>
+  </section>
+
+  <!-- 08 -->
+  <section id="visa">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Section 08</span>
+        <h2>签证与黄热病疫苗：购票前按完整航线核实</h2>
+      </div>
+      <span class="small">以下基于中国大陆普通护照假设，出票前以官方最新条例为准</span>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>目的地</th>
+            <th>入境许可（中国大陆普通护照假设）</th>
+            <th>黄热病疫苗证书（小黄本）触发逻辑</th>
+            <th>购票与行前核查重点</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>肯尼亚</td>
+            <td>须行前在线申请电子旅行许可（eTA）</td>
+            <td>通常仅对来自黄热病流行风险国家入境、或在风险国转机超规定时长的旅客查验；从中国直飞或经非风险国中转并非普遍强制接种</td>
+            <td>仅认准肯尼亚政府 `.go.ke` 官方站点提交 eTA，避开高价第三方代办壳网站；仔细核查中转地（如亚的斯亚贝巴长时间转机可能触发查验）</td>
+          </tr>
+          <tr>
+            <td>坦桑尼亚</td>
+            <td>通常办理电子签（eVisa）或按官方现行落地签政策执行</td>
+            <td>通常针对来自黄热病风险国家，或在风险国家机场过境停留超过 12 小时的旅客；非风险航线直抵一般不强制，但两肯坦陆路互跨时常被查验</td>
+            <td>若购买经埃塞俄比亚、肯尼亚等国中转联程票，出票前先核对中转停留时长是否跨过 12 小时红线；若同程串联肯坦两国则须按风险国入境规则准备</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="note">规划前提是排除“目的地对所有入境者无差别强制黄热病疫苗”的方案。肯尼亚与坦桑尼亚在单国往返、且经非黄热病风险地（如多哈、迪拜、广州等）中转或短时合规过境时通常不触发强制要求；但口岸检疫细则与航司登机查验严格与你的具体中转机场和停留小时数挂钩，务必在锁票前按完整航段复核。</p>
+
+    <div class="official-links">
+      <a class="ext-link" href="https://www.etakenya.go.ke/" target="_blank" rel="noopener">
+        肯尼亚官方 eTA (etakenya.go.ke)
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
+      <a class="ext-link" href="https://www.immigration.go.tz/" target="_blank" rel="noopener">
+        坦桑尼亚移民局 (immigration.go.tz)
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
+      <a class="ext-link" href="https://www.who.int/health-topics/yellow-fever" target="_blank" rel="noopener">
+        WHO 黄热病风险与国家要求
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- 09 -->
+  <section id="window">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Section 09</span>
+        <h2>2027 年 1 月底出发：一个月准备窗口的现实推进顺序</h2>
+      </div>
+      <span class="small">1 月下旬通常处于东非短旱季窗口，但订团顺序决定容错率</span>
+    </div>
+
+    <div class="callout-grid">
+      <article class="callout-card">
+        <h3>第一步：先锁团期与名额，后出不可退机票 <span>倒计时 D-30 ~ D-21</span></h3>
+        <p>准备窗口仅约一个月时，切忌先买特价不可退国际机票再去凑团。正确顺序是：锁定 2–3 家候选合规运营商 → 核实 1 月底现成散拼团期（或独立小团档期）与山屋/营地余位 → 核对签证/eTA 审批周期与中转航线检疫规则 → 同时锁定团位与机票。</p>
+      </article>
+      <article class="callout-card">
+        <h3>第二步：留足抵达缓冲，绝不砍山上适应日 <span>总行程预留</span></h3>
+        <p>长途洲际飞行叠加托运行李延误风险，进山前至少在阿鲁沙/莫希或内罗毕预留 1 整天休整与装备清点；出山后预留半天至 1 天缓冲再接返程国际航班。总请假跨度参考：梅鲁山 7–9 天、肯尼亚山 8–10 天、Rongai 10–12 天、Northern Circuit 12–14 天。</p>
+      </article>
+    </div>
+
+    <p class="note">季节提醒：1 月至 2 月中旬通常是三座山降水相对较少、视野较通透的登山季窗口，但赤道高海拔天气随时可能出现午后雨雪或山顶强风低温（冲顶夜体感可达 -10°C 至 -15°C 以下），防寒分层与防水装备不可按“非洲炎热”经验准备。</p>
+  </section>
+
+  <!-- 10 -->
+  <section id="checklist">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Section 10</span>
+        <h2>预订前逐项核查清单（可勾选自动保存）</h2>
+      </div>
+      <div class="checklist-toolbar">
+        <span class="small" id="check-progress">已核查 0 / 12 项</span>
+        <button type="button" class="action-btn ghost" id="reset-checks" style="padding:5px 11px;font-size:12px">重置勾选</button>
+      </div>
+    </div>
+
+    <div class="check-grid">
+      <article class="check-card">
+        <h3>路线、海拔与安全防线</h3>
+        <ul class="check-list">
+          <li><label class="check-label"><input type="checkbox" data-check="c1"><span>拿到逐日起点、最高点、睡眠营地海拔与预计徒步小时数</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c2"><span>确认适应日真实存在，未被营销话术把“抵离酒店日”混算进山上天数</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c3"><span>确认主向导野外急救资质、每日早晚血氧监测与强制下撤标准</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c4"><span>确认随队医用氧气、担架及下撤车辆接驳责任方（尤其 Chogoria 林道段）</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c5"><span>个人旅行保险已明确包含对应最高海拔（5,000m / 6,000m）徒步医疗与救援</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c6"><span>核对完整国际航段中转国与停留时长，确认签证/eTA 与黄热病证书要求</span></label></li>
+        </ul>
+      </article>
+
+      <article class="check-card">
+        <h3>团队伦理与报价透明度</h3>
+        <ul class="check-list">
+          <li><label class="check-label"><input type="checkbox" data-check="c7"><span>乞力马扎罗线已核对 KPAP 当前官方合作名单（肯尼亚山/梅鲁山已拿到书面员工政策）</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c8"><span>书面确认背夫单人负重上限（18–20kg）及入园/营地现场称重机制</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c9"><span>确认员工基础日薪独立按时发放，并拿到透明的公开小费建议与直发明细</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c10"><span>确认背夫与向导均享有意外与高山医疗保险，且雇主保障其防寒雨具与三餐帐篷</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c11"><span>报价单已逐项列明国家公园门票、露营/山屋费、救援费及增值税（18% VAT）归属</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c12"><span>明确极端天气改线、个人高反提前下撤产生的额外交通/酒店费用承担规则</span></label></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Synthesis -->
+  <section id="synthesis">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Synthesis</span>
+        <h2>最终结论不是排名，而是诚实面对取舍</h2>
+      </div>
+    </div>
+
+    <div class="callout-grid">
+      <article class="callout-card">
+        <h3>如果最看重安静与山野穿越层次</h3>
+        <p>认真看<strong>肯尼亚山 Sirimon–Chogoria（优先 6 天版）</strong>。从西坡森林荒原跨越到东坡冰斗湖与 Gorges 大峡谷，它的地貌戏剧性和清静度组合在东非极具辨识度。</p>
+      </article>
+      <article class="callout-card">
+        <h3>如果执念是站在非洲最高点</h3>
+        <p>在<strong>乞力马扎罗 Rongai（7 天）与 Northern Circuit（8–9 天）</strong>之间按假期与预算选：Rongai 天数更紧凑、北坡上山相对清静；Northern Circuit 给足高海拔适应曲线，但两者冲顶段都会汇入主峰人流。</p>
+      </article>
+      <article class="callout-card">
+        <h3>如果总假期最紧、钟情破火山口窄脊</h3>
+        <p>看<strong>梅鲁山 Momella（4 天）</strong>。山上仅需 4 天且火山灰锥与马蹄形峭壁视觉冲击力极强，但短行程绝不等于轻松散步，冲顶夜的爬升时长与山脊暴露感需严肃对待。</p>
+      </article>
+      <article class="callout-card">
+        <h3>如果劳动伦理是不可妥协的硬门槛</h3>
+        <p>不要只选山，要<strong>筛具体运营商</strong>。乞力马扎罗直接从 KPAP 认证名单起步；所有目的地一律要求对方书面回复背夫负重、基础工资、保险、食宿装备与小费制度——含糊其辞或仅靠销售口头打包票的，直接淘汰。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 11 -->
+  <section id="sources">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Section 11</span>
+        <h2>参考资料与官方核验入口</h2>
+      </div>
+      <span class="small">公园规费、入境政策与合作社名录会动态更新，预订前请以官方页面为准</span>
+    </div>
+
+    <ol class="sources">
+      <li><a href="https://www.kws.go.ke/" target="_blank" rel="noopener">Kenya Wildlife Service（KWS）</a>：肯尼亚山国家公园官方管理、入园规费与安全指引。</li>
+      <li><a href="https://www.mountainclubkenya.com/" target="_blank" rel="noopener">Mountain Club of Kenya（MCK）</a>：肯尼亚山各徒步/攀登路线历史、营地与山地资料。</li>
+      <li><a href="https://www.tanzaniaparks.go.tz/" target="_blank" rel="noopener">Tanzania National Parks（TANAPA）</a>：阿鲁沙国家公园（梅鲁山）与乞力马扎罗国家公园官方管理机构。</li>
+      <li><a href="https://www.kilimanjaro-porters.org/" target="_blank" rel="noopener">Kilimanjaro Porters Assistance Project（KPAP）</a>：独立背夫权益监督项目、现行合规合作旅行社名录与小费指南。</li>
+      <li><a href="https://www.etakenya.go.ke/" target="_blank" rel="noopener">Kenya Electronic Travel Authorisation（eTA）</a>：肯尼亚政府官方电子旅行许可申请入口。</li>
+      <li><a href="https://www.immigration.go.tz/" target="_blank" rel="noopener">Tanzania Immigration Services Department</a>：坦桑尼亚官方电子签证与入境规定。</li>
+      <li><a href="https://www.who.int/health-topics/yellow-fever" target="_blank" rel="noopener">World Health Organization – Yellow Fever</a>：世卫组织黄热病流行区名录与国际预防接种证书规范。</li>
+      <li><a href="https://www.cdc.gov/yellow-book/" target="_blank" rel="noopener">CDC Yellow Book（Health Information for International Travel）</a>：高海拔旅行医学预防与各国黄热病入境规则参考。</li>
+    </ol>
+
+    <details class="photo-credits">
+      <summary>展开查看纪实影像来源与开源许可署名（Wikimedia Commons）</summary>
+      <ul>
+        <li>封面日出与 Mawenzi 远眺：<em>Mawenzi Cone at sunrise from Kilimanjaro crater rim</em> by Sbork (CC BY-SA 3.0)</li>
+        <li>梅鲁山火山口全景：<em>Mont Méru vue sur Ash Cone</em> by Galano (CC BY-SA 3.0)</li>
+        <li>梅鲁山火山灰锥近景：<em>Meru Ashcone</em> by Christoph Buser (CC BY-SA 3.0)</li>
+        <li>肯尼亚山三主峰同框：<em>Mount Kenya Lenana Nelion Batian</em> by Franco Pecchio (CC BY 2.0)</li>
+        <li>肯尼亚山 Chogoria 峡谷：<em>Mt kenya gorges valley chogoria route</em> by Mehmet Karatay (CC BY-SA 3.0)</li>
+        <li>肯尼亚山 The Temple 与冰斗湖：<em>Mt kenya the temple</em> by Mehmet Karatay (CC BY-SA 3.0)</li>
+        <li>高山巨型半边莲：<em>Lobelia gregoriana 05</em> by Dwergenpaartje (CC BY-SA 4.0)</li>
+        <li>乞力马扎罗雪顶全景：<em>Mount Kilimanjaro</em> by Muhammad Mahdi Karim (GFDL 1.2)</li>
+        <li>Rongai 侧 Mawenzi 峰：<em>Mawenzi 2009</em> by Christoph Strässler (CC BY-SA 2.0)</li>
+        <li>Uhuru Peak 顶峰雪脊：<em>Uhuru Peak Mt. Kilimanjaro 1</em> via Wikimedia Commons (CC BY-SA 3.0)</li>
+        <li>高海拔营地背夫与向导团队：<em>Kilimanjaro porters on the higher camps</em> by FokshaAnatolii (CC BY-SA 4.0)</li>
+      </ul>
+    </details>
+  </section>
+
+  <footer>
+    <div>
+      <p>制作说明：本页为独立山地徒步规划比较指南，不代表任何旅行社报价、实时团期库存、医疗处方或官方入境裁定。价格、规费、签证与山地路况均须在预订前向官方机构与具体运营商书面复核。</p>
+      <p>支持桌面与移动端浏览、点击图片高清放大、核查项本地自动保存，亦可通过浏览器「打印 → 另存为 PDF」离线携带。</p>
+    </div>
+    <div>规划版本基准：2027.01 出行参考</div>
+  </footer>
+</main>
+
+<!-- Lightbox Modal -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大预览">
+  <button type="button" class="lightbox-close" id="lightbox-close">关闭 (Esc)</button>
+  <img id="lightbox-img" src="" alt="">
+  <div class="lightbox-caption" id="lightbox-caption"></div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  // 1. Decision Compass -> In-place recommendation + Table column highlight
+  var picks = {
+    kenya: {
+      tag: "优先细看 · KENYA · 6 天版",
+      title: "肯尼亚山 Sirimon–Chogoria 跨山穿越",
+      desc: "不执着于“非洲第一高度”头衔时，这条线在景观层次、跨山穿越感与清静度上非常突出：西侧 Sirimon 稳步爬升，东侧 Chogoria 下撤途经 Gorges Valley 峡谷与冰斗湖，视觉跨度极大。",
+      tradeoff: "徒步登顶点为 Point Lenana（4,985m），主峰 Batian/Nelion 属技术攀岩；建议选 6 天版留出适应日，并提前确认 Chogoria 侧下撤四驱车接驳位置。"
+    },
+    rongai: {
+      tag: "优先细看 · TANZANIA · 7 天版",
+      title: "乞力马扎罗 Rongai 北坡路线",
+      desc: "目标明确锁定非洲最高点 Uhuru Peak（5,895m），同时希望避开南坡热门路线前几天的拥挤人潮；北坡气候相对干燥，Mawenzi 锯齿峰下的营地景观独特。",
+      tradeoff: "务必核实山上有完整 7 天并包含 Mawenzi Tarn 适应日；抵达 Kibo 大本营及冲顶夜仍会与其他路线队伍汇合，并非全程无人。"
+    },
+    northern: {
+      tag: "优先细看 · TANZANIA · 8–9 天版",
+      title: "乞力马扎罗 Northern Circuit 北环大线",
+      desc: "四条路线中海拔适应节奏最从容的方案：在 3,800–4,200m 区间连续多晚“爬高睡低”环绕寂静北坡，大幅提升 5,895m 冲顶安全性与体感舒适度。",
+      tradeoff: "总旅行时间最长（建议预留 12–14 天）、套餐预算与小费总额最高；1 个月准备窗口内需尽快核实现成团期。"
+    },
+    meru: {
+      tag: "优先细看 · TANZANIA · 4 天版",
+      title: "梅鲁山 Momella 破火山口往返线",
+      desc: "总假期最紧凑（总行程 7–9 天即可成行），却能走上极具视觉张力的马蹄形破火山口窄脊，近距离俯瞰内部火山灰锥并远眺乞力马扎罗。",
+      tradeoff: "海拔 4,566m 低于另两座山，但冲顶日极长且局部山脊暴露；全山单一主线共用山屋，须按规定由国家公园武装护林员陪同。"
+    }
+  };
+
+  var compassBtns = document.querySelectorAll("[data-pick]");
+  var tagEl = document.getElementById("compass-tag");
+  var titleEl = document.getElementById("compass-title");
+  var descEl = document.getElementById("compass-desc");
+  var tradeEl = document.getElementById("compass-tradeoff");
+
+  function setHighlightedCol(colKey) {
+    document.querySelectorAll("#compare-table [data-col]").forEach(function (cell) {
+      cell.classList.toggle("is-highlighted", cell.getAttribute("data-col") === colKey);
+    });
+  }
+
+  compassBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var key = btn.getAttribute("data-pick");
+      var d = picks[key];
+      if (!d) return;
+      compassBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+      tagEl.textContent = d.tag;
+      titleEl.textContent = d.title;
+      descEl.textContent = d.desc;
+      tradeEl.textContent = d.tradeoff;
+      setHighlightedCol(key);
+    });
+  });
+
+  // 2. Comparison Table Category Filter
+  var filterBtns = document.querySelectorAll(".matrix-filter");
+  var rows = document.querySelectorAll("#compare-table tbody tr");
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var cat = btn.getAttribute("data-cat");
+      filterBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+      rows.forEach(function (row) {
+        row.style.display = (cat === "all" || row.getAttribute("data-cat") === cat) ? "" : "none";
+      });
+    });
+  });
+
+  // 3. Elevation Profile Series Highlighter
+  var legendBtns = document.querySelectorAll(".legend-item");
+  var seriesEls = document.querySelectorAll(".elev-series");
+  legendBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var target = btn.getAttribute("data-line");
+      legendBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+      seriesEls.forEach(function (g) {
+        var match = target === "all" || g.getAttribute("data-series") === target;
+        g.style.opacity = match ? "1" : "0.14";
+      });
+    });
+  });
+
+  // 4. Copy English Operator Inquiry Template
+  var copyBtn = document.getElementById("copy-email-btn");
+  var emailPre = document.getElementById("email-template");
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 2600);
+  }
+
+  if (copyBtn && emailPre) {
+    copyBtn.addEventListener("click", function () {
+      var text = emailPre.textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          showToast("已复制英文询盘邮件模板，可直接粘贴发给运营商");
+        });
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast("已复制英文询盘邮件模板");
+      }
+    });
+  }
+
+  // 5. Persistent Pre-Booking Checklist
+  var STORAGE_KEY = "ea_trek_guide_checks_v1";
+  var checkboxes = document.querySelectorAll("[data-check]");
+  var progressEl = document.getElementById("check-progress");
+  var resetBtn = document.getElementById("reset-checks");
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); } catch (e) { saved = {}; }
+
+  function updateProgress() {
+    var done = 0;
+    checkboxes.forEach(function (cb) { if (cb.checked) done++; });
+    if (progressEl) progressEl.textContent = "已核查 " + done + " / " + checkboxes.length + " 项";
+  }
+
+  checkboxes.forEach(function (cb) {
+    var id = cb.getAttribute("data-check");
+    if (saved[id]) cb.checked = true;
+    cb.addEventListener("change", function () {
+      saved[id] = cb.checked;
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(saved)); } catch (e) {}
+      updateProgress();
+    });
+  });
+  updateProgress();
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", function () {
+      saved = {};
+      checkboxes.forEach(function (cb) { cb.checked = false; });
+      try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+      updateProgress();
+      showToast("已重置核查清单");
+    });
+  }
+
+  // 6. Photo Lightbox
+  var lb = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lightbox-img");
+  var lbCap = document.getElementById("lightbox-caption");
+  var lbClose = document.getElementById("lightbox-close");
+
+  function closeLightbox() {
+    lb.classList.remove("open");
+    lbImg.removeAttribute("src");
+  }
+
+  document.querySelectorAll("[data-lightbox]").forEach(function (el) {
+    el.addEventListener("click", function () {
+      lbImg.src = el.getAttribute("data-lightbox");
+      lbCap.textContent = el.getAttribute("data-caption") || "";
+      lb.classList.add("open");
+    });
+  });
+  lbClose.addEventListener("click", closeLightbox);
+  lb.addEventListener("click", function (e) {
+    if (e.target === lb) closeLightbox();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && lb.classList.contains("open")) closeLightbox();
+  });
+
+  // 7. Scroll-spy for Sticky Subnav
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".subnav a"));
+  var sections = navLinks.map(function (a) {
+    return document.querySelector(a.getAttribute("href"));
+  }).filter(Boolean);
+
+  if ("IntersectionObserver" in window && sections.length) {
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          var id = "#" + entry.target.id;
+          navLinks.forEach(function (a) {
+            a.classList.toggle("active", a.getAttribute("href") === id);
+          });
+        }
+      });
+    }, { rootMargin: "-22% 0px -68% 0px" });
+    sections.forEach(function (s) { obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
