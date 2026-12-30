@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="梅鲁山、肯尼亚山、乞力马扎罗四条徒步路线（Momella、Sirimon–Chogoria、Rongai、Northern Circuit）的独立田野比较：实景地貌、海拔节奏、人流真相、高反安全、背夫伦理、预算与签证。">
+<meta name="description" content="梅鲁山、肯尼亚山、乞力马扎罗四条徒步路线与东非 Safari 综合行程指南：实景地貌、海拔节奏、梅鲁山/肯尼亚山+Safari 逐日排期、KPAP 背夫伦理、机票避坑与签证检疫。">
 <meta property="og:type" content="article">
-<meta property="og:title" content="东非高山徒步路线田野指南｜梅鲁山・肯尼亚山・乞力马扎罗">
-<meta property="og:description" content="三座山、四条路线的独立取舍指南：荒野感、海拔适应曲线、后勤伦理核查与 2027 年 1 月底出行规划。">
+<meta property="og:title" content="东非高山徒步 × Safari 综合田野指南｜梅鲁山・肯尼亚山・乞力马扎罗">
+<meta property="og:description" content="三座山、四条徒步线与坦桑/肯尼亚 Safari 综合排期取舍：海拔曲线、1 月角马产犊季衔接、KPAP 实盘报团与行前核查。">
 <meta property="og:image" content="https://rosewei201796.github.io/east-africa-mountain-routes/assets/hero-kili.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1e3128">
-<title>东非高山徒步路线田野指南｜梅鲁山・肯尼亚山・乞力马扎罗</title>
+<title>东非高山徒步 × Safari 综合田野指南｜梅鲁山・肯尼亚山・乞力马扎罗</title>
 <style>
 :root {
   --bg: #f5f3ec;
@@ -661,7 +661,143 @@ th.is-highlighted {
   line-height: 1.58;
 }
 
-/* 04: Field Terrain & Crowding Reality */
+/* 04: Trek + Safari Integrated Combo Cards */
+.safari-rule-bar {
+  background: linear-gradient(135deg, #213a2e 0%, #2d4d3e 100%);
+  color: #f4f2ea;
+  border-radius: var(--radius-lg);
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  box-shadow: var(--shadow-sm);
+}
+.safari-rule-bar div b {
+  display: block;
+  font-size: 14.5px;
+  color: #f0d7b5;
+  margin-bottom: 5px;
+}
+.safari-rule-bar div p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.62;
+  color: rgba(244, 242, 234, 0.88);
+}
+.combo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 20px;
+}
+.combo-card {
+  min-width: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+.combo-photo {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #d8d4c8;
+  cursor: zoom-in;
+}
+.combo-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .45s cubic-bezier(.2,.7,.2,1);
+}
+@media (hover: hover) and (pointer: fine) {
+  .combo-photo:hover img { transform: scale(1.035); }
+}
+.combo-body {
+  padding: 18px 19px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.combo-kicker {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ochre);
+  letter-spacing: .04em;
+  margin-bottom: 4px;
+}
+.combo-sub {
+  font-size: 13.5px;
+  color: var(--pine);
+  font-weight: 600;
+  margin: 2px 0 12px;
+}
+.combo-days {
+  list-style: none;
+  padding: 0 0 0 12px;
+  margin: 0 0 14px;
+  border-left: 2px solid var(--pine-tint);
+  font-size: 13px;
+  flex: 1;
+}
+.combo-days li {
+  margin-bottom: 6px;
+  color: var(--ink-soft);
+  line-height: 1.56;
+}
+.combo-days li b {
+  color: var(--ink);
+  font-weight: 650;
+  margin-right: 4px;
+}
+.combo-booking-tip {
+  background: var(--pine-tint);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  line-height: 1.56;
+}
+.combo-booking-tip b { color: var(--pine-deep); }
+.operator-box {
+  margin-top: 18px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+}
+.operator-box h3 {
+  font-size: 17px;
+  color: var(--pine);
+  margin-bottom: 6px;
+}
+.operator-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+.operator-item {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 13px 15px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+.operator-item b {
+  display: block;
+  font-size: 14.5px;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+
+/* 05: Field Terrain & Crowding Reality */
 .terrain-strip {
   display: grid;
   grid-template-columns: 1.05fr 1.25fr;
@@ -1108,10 +1244,10 @@ footer p { margin: 0 0 6px; max-width: 780px; }
 }
 
 /* Responsive */
-@media (max-width: 920px) {
-  .mtn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .mtn-card:last-child { grid-column: span 2; }
-  .compass-result, .terrain-strip, .ethics-banner { grid-template-columns: 1fr; }
+@media (max-width: 960px) {
+  .mtn-grid, .combo-grid, .operator-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mtn-card:last-child, .combo-card:last-child, .operator-item:last-child { grid-column: span 2; }
+  .safari-rule-bar, .compass-result, .terrain-strip, .ethics-banner { grid-template-columns: 1fr; }
   .ethics-intro { padding: 18px 20px 22px; }
   .ethics-photo { aspect-ratio: 16 / 9; min-height: 0; }
 }
@@ -1120,10 +1256,10 @@ footer p { margin: 0 0 6px; max-width: 780px; }
   .hero-inner { padding: 64px 18px 32px; }
   main { padding: 14px 16px 64px; }
   section { margin: 38px 0; }
-  .mtn-grid, .route-grid, .callout-grid, .budget-bars, .check-grid, .seven-list {
+  .mtn-grid, .combo-grid, .operator-grid, .route-grid, .callout-grid, .budget-bars, .check-grid, .seven-list {
     grid-template-columns: 1fr;
   }
-  .mtn-card:last-child { grid-column: auto; }
+  .mtn-card:last-child, .combo-card:last-child, .operator-item:last-child { grid-column: auto; }
   .sources, .photo-credits ul { columns: 1; }
 }
 @media print {
@@ -1148,13 +1284,13 @@ footer p { margin: 0 0 6px; max-width: 780px; }
       <svg viewBox="0 0 24 24" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 20 10 6 15 14 18 10 22 20 3 20"/></svg>
       East Africa · Alpine Trekking Field Guide
     </div>
-    <h1>三座山，四种截然不同的东非山地体验</h1>
-    <p class="hero-lead">梅鲁山（Mount Meru）、肯尼亚山（Mount Kenya）与乞力马扎罗（Rongai / Northern Circuit）独立比较。这里不排“哪座最好”，而是把人流真相、荒野穿越感、高海拔适应节奏、准备窗口与当地背夫劳动保障摊开对比。</p>
+    <h1>三座山、四条徒步线与东非 Safari 综合方案</h1>
+    <p class="hero-lead">梅鲁山（Mount Meru）、肯尼亚山（Mount Kenya）、乞力马扎罗（Rongai / Northern Circuit）独立比较，以及「先爬山、后看动物」的 9–14 天综合排期。把海拔适应曲线、1 月下旬角马产犊季红利、人流真相、KPAP 背夫伦理与实盘锁团策略一次摊开。</p>
     <div class="hero-bottom">
       <div class="meta-pills">
-        <span class="pill">规划基准：2027 年 1 月底出发</span>
-        <span class="pill">准备窗口：约 1 个月</span>
-        <span class="pill">国际机票参考：约 ¥8,000</span>
+        <span class="pill">规划窗口：2027 年 1 月中下旬</span>
+        <span class="pill">核心假期锚点：9–10 天 / 12–14 天</span>
+        <span class="pill">上海往返 JRO 实测好票：¥8,390–10,801</span>
         <span class="pill">中国大陆普通护照假设（行前复核）</span>
       </div>
       <span class="hero-caption">封面实景：乞力马扎罗 Kibo 火山口日出远眺冰川与 Mawenzi 峰</span>
@@ -1166,15 +1302,16 @@ footer p { margin: 0 0 6px; max-width: 780px; }
   <div class="subnav-inner">
     <a href="#overview" class="active">01 三山总览</a>
     <a href="#matrix">02 横向比较</a>
-    <a href="#routes">03 路线与海拔</a>
-    <a href="#crowds">04 人流与地貌</a>
-    <a href="#safety">05 高反与安全</a>
-    <a href="#ethics">06 背夫伦理核查</a>
-    <a href="#budget">07 费用与时间</a>
-    <a href="#visa">08 签证与黄热病</a>
-    <a href="#window">09 一月底可行性</a>
-    <a href="#checklist">10 行前核查单</a>
-    <a href="#sources">11 官方来源</a>
+    <a href="#routes">03 路线海拔</a>
+    <a href="#safari">04 徒步+Safari</a>
+    <a href="#crowds">05 人流地貌</a>
+    <a href="#safety">06 高反安全</a>
+    <a href="#ethics">07 背夫伦理</a>
+    <a href="#budget">08 预算机票</a>
+    <a href="#visa">09 签证检疫</a>
+    <a href="#window">10 一月排期</a>
+    <a href="#checklist">11 核查清单</a>
+    <a href="#sources">12 官方来源</a>
   </div>
 </nav>
 
@@ -1262,21 +1399,22 @@ footer p { margin: 0 0 6px; max-width: 780px; }
       <div class="compass-top">
         <h3>按你的第一诉求快速收窄（联动下方对比表高亮）</h3>
         <div class="chip-row" role="group" aria-label="核心诉求切换">
-          <button type="button" class="chip-btn" data-pick="kenya" aria-pressed="true">安静与荒野穿越感</button>
+          <button type="button" class="chip-btn" data-pick="safari" aria-pressed="true">9–10 天徒步 + Safari 兼顾</button>
+          <button type="button" class="chip-btn" data-pick="kenya" aria-pressed="false">安静与荒野穿越感</button>
           <button type="button" class="chip-btn" data-pick="rongai" aria-pressed="false">登非洲最高峰（均衡）</button>
-          <button type="button" class="chip-btn" data-pick="northern" aria-pressed="false">最高峰 + 最充分高反适应</button>
-          <button type="button" class="chip-btn" data-pick="meru" aria-pressed="false">假期最紧 + 火山口山脊</button>
+          <button type="button" class="chip-btn" data-pick="northern" aria-pressed="false">最高峰 + 最稳高反适应</button>
+          <button type="button" class="chip-btn" data-pick="meru" aria-pressed="false">纯火山口窄脊速刷</button>
         </div>
       </div>
       <div class="compass-result" id="compass-panel">
         <div>
-          <span class="compass-pick-tag" id="compass-tag">优先细看 · KENYA · 6 天版</span>
-          <h4 id="compass-title">肯尼亚山 Sirimon–Chogoria 跨山穿越</h4>
-          <p id="compass-desc">不执着于“非洲第一高度”头衔时，这条线在景观层次、跨山穿越感与清静度上非常突出：西侧 Sirimon 稳步爬升，东侧 Chogoria 下撤途经 Gorges Valley 峡谷与冰斗湖，视觉跨度极大。</p>
+          <span class="compass-pick-tag" id="compass-tag">优先细看 · TANZANIA · 9–10 天双主菜</span>
+          <h4 id="compass-title">梅鲁山 Momella（4D）+ 塔兰吉雷 &amp; 恩戈罗恩戈罗火山口 Safari（2–3D）</h4>
+          <p id="compass-desc">9–10 天总假期唯一能从容拿下“4,566m 破火山口窄脊 + 世界级火山口动物奇观”的不赶路组合：国际航班同样直落乞力马扎罗机场（JRO），山脚阿鲁沙本身就是坦桑北环 Safari 总起点，零国内转机折腾。</p>
         </div>
         <div class="compass-tradeoff">
           <b>核心取舍与底线</b>
-          <span id="compass-tradeoff">徒步登顶点为 Point Lenana（4,985m），主峰 Batian/Nelion 属技术攀岩；建议选 6 天版留出适应日，并提前确认 Chogoria 侧下撤四驱车接驳位置。</span>
+          <span id="compass-tradeoff">坚持「先爬山、后 Safari」；若假期能放宽到 11–12 天，可进一步延伸至南塞伦盖蒂 Ndutu 蹲守 1 月底百万角马产犊季，但须先锁营地与山屋余位再出机票。</span>
         </div>
       </div>
     </div>
@@ -1306,26 +1444,26 @@ footer p { margin: 0 0 6px; max-width: 780px; }
         <thead>
           <tr>
             <th>维度</th>
-            <th data-col="meru">梅鲁山 · Momella</th>
-            <th data-col="kenya" class="is-highlighted">肯尼亚山 · Sirimon–Chogoria</th>
+            <th data-col="meru" class="is-highlighted">梅鲁山 · Momella</th>
+            <th data-col="kenya">肯尼亚山 · Sirimon–Chogoria</th>
             <th data-col="rongai">乞力马扎罗 · Rongai</th>
             <th data-col="northern">乞力马扎罗 · Northern Circuit</th>
           </tr>
         </thead>
         <tbody>
-          <tr data-cat="route"><td>国家 / 区域</td><td data-col="meru">坦桑尼亚，阿鲁沙国家公园</td><td data-col="kenya" class="is-highlighted">肯尼亚，肯尼亚山国家公园</td><td data-col="rongai">坦桑尼亚，乞力马扎罗国家公园</td><td data-col="northern">坦桑尼亚，乞力马扎罗国家公园</td></tr>
-          <tr data-cat="route"><td>徒步目标点</td><td data-col="meru">Socialist Peak，4,566m</td><td data-col="kenya" class="is-highlighted">Point Lenana，4,985m</td><td data-col="rongai">Uhuru Peak，5,895m</td><td data-col="northern">Uhuru Peak，5,895m</td></tr>
-          <tr data-cat="route"><td>常见山上天数</td><td data-col="meru">4 天（建议不压缩为 3 天）</td><td data-col="kenya" class="is-highlighted">5–6 天（优先 6 天）</td><td data-col="rongai">7 天左右</td><td data-col="northern">8–9 天左右</td></tr>
-          <tr data-cat="route"><td>路线形态</td><td data-col="meru">同一路线往返</td><td data-col="kenya" class="is-highlighted">跨山穿越：Sirimon 上、Chogoria 下</td><td data-col="rongai">北侧上山，通常经 Marangu 方向下山</td><td data-col="northern">西侧入山，大环线绕行北坡后汇合登顶</td></tr>
-          <tr data-cat="scenery"><td>人流 / 安静感</td><td data-col="meru">总体较少；单一主登顶线，山屋共享</td><td data-col="kenya" class="is-highlighted">整体相对少；Chogoria 侧荒野感强</td><td data-col="rongai">前半段相对安静；后段与其他路线汇合</td><td data-col="northern">前中段通常较安静；登顶区仍会汇流</td></tr>
-          <tr data-cat="route"><td>主要挑战</td><td data-col="meru">冲顶日极长、火山口山脊局部暴露、海拔</td><td data-col="kenya" class="is-highlighted">海拔近五千、连续爬升、碎石岩坡与长穿越</td><td data-col="rongai">海拔适应、漫长冲顶夜、低温与干燥风沙</td><td data-col="northern">超高海拔暴露、长距离、多日连续露营负荷</td></tr>
-          <tr data-cat="route"><td>技术要求</td><td data-col="meru">徒步为主；局部岩石需手脚辅助，无需绳索</td><td data-col="kenya" class="is-highlighted">Point Lenana 徒步可达；Batian / Nelion 属技术攀登</td><td data-col="rongai">常规登顶为非技术性高海拔徒步</td><td data-col="northern">常规登顶为非技术性高海拔徒步</td></tr>
-          <tr data-cat="scenery"><td>地貌亮点</td><td data-col="meru">马蹄形火山口、Ash Cone、山地雨林、窄脊</td><td data-col="kenya" class="is-highlighted">冰斗湖、Gorges 峡谷、巨型高山植物、花岗岩峰群</td><td data-col="rongai">北侧旱坡视野、Mawenzi 锯齿峰群、高山荒漠</td><td data-col="northern">五重生态带、Shira 高原、北坡荒原、Kibo 雪顶</td></tr>
-          <tr data-cat="ops"><td>住宿条件</td><td data-col="meru">指定固定山屋（Miriakamba、Saddle）</td><td data-col="kenya" class="is-highlighted">山屋与露营混合，视运营商和具体营地安排</td><td data-col="rongai">主要为帐篷营地（下撤经山屋区仍驻帐篷）</td><td data-col="northern">全程帐篷营地</td></tr>
-          <tr data-cat="ops"><td>后勤团队</td><td data-col="meru">向导、武装护林员（必配）、背夫 / 厨师</td><td data-col="kenya" class="is-highlighted">向导、背夫、厨师，按行程配置</td><td data-col="rongai">向导、背夫、厨师、营地后勤团队</td><td data-col="northern">向导、背夫、厨师、营地后勤团队</td></tr>
-          <tr data-cat="ops"><td>伦理核查线索</td><td data-col="meru">逐家索取书面工资、负重与保险；公开第三方监督少</td><td data-col="kenya" class="is-highlighted">核实本地背夫协会合作、18kg 负重上限与医疗保障</td><td data-col="rongai">优先筛查 KPAP 官方合作运营商名单与现场称重机制</td><td data-col="northern">优先筛查 KPAP 官方合作运营商名单与现场称重机制</td></tr>
-          <tr data-cat="ops"><td>总假期效率</td><td data-col="meru">山上最短（4 天），总行程仍需预留 7–9 天</td><td data-col="kenya" class="is-highlighted">均衡；山上 5–6 天，总行程约 8–10 天</td><td data-col="rongai">中等偏长；总行程约 10–12 天</td><td data-col="northern">最长；总行程约 12–14 天，准备与休假成本最高</td></tr>
-          <tr data-cat="scenery"><td>核心取舍总结</td><td data-col="meru">天数短、火山口震撼；绝对海拔低于另两座</td><td data-col="kenya" class="is-highlighted">穿越感与地貌丰富度极佳；非“非洲最高峰”</td><td data-col="rongai">能登非洲之巅且避开南坡拥堵；冲顶段仍汇流</td><td data-col="northern">最高峰 + 最稳海拔适应曲线；预算与假期门槛最高</td></tr>
+          <tr data-cat="route"><td>国家 / 区域</td><td data-col="meru" class="is-highlighted">坦桑尼亚，阿鲁沙国家公园</td><td data-col="kenya">肯尼亚，肯尼亚山国家公园</td><td data-col="rongai">坦桑尼亚，乞力马扎罗国家公园</td><td data-col="northern">坦桑尼亚，乞力马扎罗国家公园</td></tr>
+          <tr data-cat="route"><td>徒步目标点</td><td data-col="meru" class="is-highlighted">Socialist Peak，4,566m</td><td data-col="kenya">Point Lenana，4,985m</td><td data-col="rongai">Uhuru Peak，5,895m</td><td data-col="northern">Uhuru Peak，5,895m</td></tr>
+          <tr data-cat="route"><td>常见山上天数</td><td data-col="meru" class="is-highlighted">4 天（建议不压缩为 3 天）</td><td data-col="kenya">5–6 天（优先 6 天）</td><td data-col="rongai">7 天左右</td><td data-col="northern">8–9 天左右</td></tr>
+          <tr data-cat="route"><td>路线形态</td><td data-col="meru" class="is-highlighted">同一路线往返</td><td data-col="kenya">跨山穿越：Sirimon 上、Chogoria 下</td><td data-col="rongai">北侧上山，通常经 Marangu 方向下山</td><td data-col="northern">西侧入山，大环线绕行北坡后汇合登顶</td></tr>
+          <tr data-cat="scenery"><td>人流 / 安静感</td><td data-col="meru" class="is-highlighted">总体较少；单一主登顶线，山屋共享</td><td data-col="kenya">整体相对少；Chogoria 侧荒野感强</td><td data-col="rongai">前半段相对安静；后段与其他路线汇合</td><td data-col="northern">前中段通常较安静；登顶区仍会汇流</td></tr>
+          <tr data-cat="route"><td>主要挑战</td><td data-col="meru" class="is-highlighted">冲顶日极长、火山口山脊局部暴露、海拔</td><td data-col="kenya">海拔近五千、连续爬升、碎石岩坡与长穿越</td><td data-col="rongai">海拔适应、漫长冲顶夜、低温与干燥风沙</td><td data-col="northern">超高海拔暴露、长距离、多日连续露营负荷</td></tr>
+          <tr data-cat="route"><td>技术要求</td><td data-col="meru" class="is-highlighted">徒步为主；局部岩石需手脚辅助，无需绳索</td><td data-col="kenya">Point Lenana 徒步可达；Batian / Nelion 属技术攀登</td><td data-col="rongai">常规登顶为非技术性高海拔徒步</td><td data-col="northern">常规登顶为非技术性高海拔徒步</td></tr>
+          <tr data-cat="scenery"><td>地貌亮点</td><td data-col="meru" class="is-highlighted">马蹄形火山口、Ash Cone、山地雨林、窄脊</td><td data-col="kenya">冰斗湖、Gorges 峡谷、巨型高山植物、花岗岩峰群</td><td data-col="rongai">北侧旱坡视野、Mawenzi 锯齿峰群、高山荒漠</td><td data-col="northern">五重生态带、Shira 高原、北坡荒原、Kibo 雪顶</td></tr>
+          <tr data-cat="ops"><td>住宿条件</td><td data-col="meru" class="is-highlighted">指定固定山屋（Miriakamba、Saddle）</td><td data-col="kenya">山屋与露营混合，视运营商和具体营地安排</td><td data-col="rongai">主要为帐篷营地（下撤经山屋区仍驻帐篷）</td><td data-col="northern">全程帐篷营地</td></tr>
+          <tr data-cat="ops"><td>后勤团队</td><td data-col="meru" class="is-highlighted">向导、武装护林员（必配）、背夫 / 厨师</td><td data-col="kenya">向导、背夫、厨师，按行程配置</td><td data-col="rongai">向导、背夫、厨师、营地后勤团队</td><td data-col="northern">向导、背夫、厨师、营地后勤团队</td></tr>
+          <tr data-cat="ops"><td>伦理核查线索</td><td data-col="meru" class="is-highlighted">逐家索取书面工资、负重与保险；公开第三方监督少</td><td data-col="kenya">核实本地背夫协会合作、18kg 负重上限与医疗保障</td><td data-col="rongai">优先筛查 KPAP 官方合作运营商名单与现场称重机制</td><td data-col="northern">优先筛查 KPAP 官方合作运营商名单与现场称重机制</td></tr>
+          <tr data-cat="ops"><td>总假期效率</td><td data-col="meru" class="is-highlighted">山上最短（4 天），9–10 天可兼顾北环 Safari</td><td data-col="kenya">均衡；纯山 8–10 天，加 Safari 建议 12–14 天</td><td data-col="rongai">中等偏长；纯山即需 10–11 天，加 Safari 需 12–13 天</td><td data-col="northern">最长；纯山即需 12–13 天，准备与休假成本最高</td></tr>
+          <tr data-cat="scenery"><td>核心取舍总结</td><td data-col="meru" class="is-highlighted">天数短、火山口震撼、最易衔接坦桑 Safari</td><td data-col="kenya">穿越感与地貌丰富度极佳；顺接 Ol Pejeta / 桑布鲁</td><td data-col="rongai">能登非洲之巅且避开南坡拥堵；冲顶段仍汇流</td><td data-col="northern">最高峰 + 最稳海拔适应曲线；预算与假期门槛最高</td></tr>
         </tbody>
       </table>
     </div>
@@ -1519,11 +1657,183 @@ footer p { margin: 0 0 6px; max-width: 780px; }
     </div>
   </section>
 
-  <!-- 04 -->
-  <section id="crowds">
+  <!-- 04: Trek + Safari Integrated Itineraries -->
+  <section id="safari">
     <div class="section-head">
       <div>
         <span class="section-num">Section 04</span>
+        <h2>徒步 + Safari 综合行程与 1 月实盘组合</h2>
+      </div>
+      <span class="small">结合 1 月中下旬季节窗口、机场动线与总请假天数的三套落地排期</span>
+    </div>
+
+    <div class="safari-rule-bar">
+      <div>
+        <b>黄金排程铁律：先爬山、后 Safari</b>
+        <p>前半程趁体能满格打完高海拔冲顶硬仗；下山后坐进敞篷四驱越野车看动物，刚好作为高海拔后的主动恢复休整，也为山上可能因天气微调留出天然缓冲，不误返程国际航班。</p>
+      </div>
+      <div>
+        <b>1 月底季节王牌：坦桑角马产犊季</b>
+        <p>1 月下旬至 2 月，百万角马大迁徙正好停留在坦桑尼亚南塞伦盖蒂 / Ndutu 短草平原进入产犊季（Calving Season），幼崽与狮群猎豹捕食密度处于全年巅峰；此时肯尼亚马赛马拉无渡河大军，但中部犀牛与北方特产五兽正值旱季好视野。</p>
+      </div>
+      <div>
+        <b>机场零折腾：梅鲁山同样直落 JRO</b>
+        <p>乞力马扎罗国际机场（JRO）位于阿鲁沙与莫希正中间：往西 35–60 分钟即达梅鲁山脚（Usa River / 阿鲁沙），而阿鲁沙本身就是坦桑北环 Safari 的总发车点，爬山转 Safari 全程无需加飞国内支线。</p>
+      </div>
+    </div>
+
+    <div class="combo-grid">
+      <!-- Combo A -->
+      <article class="combo-card">
+        <div class="combo-photo" data-lightbox="./assets/safari-ngorongoro.jpg" data-caption="坦桑尼亚恩戈罗恩戈罗火山口（Ngorongoro Crater）谷底草原与湖泊全景 · Photo: PLBechly / CC BY-SA 4.0">
+          <img src="./assets/safari-ngorongoro.jpg" alt="恩戈罗恩戈罗火山口翠绿谷底草原全景" style="object-position: center 55%;">
+          <div class="route-badge-bar">
+            <span class="route-tag">9–10 天总假期首选</span>
+            <span class="route-peak-tag">JRO 进出</span>
+          </div>
+        </div>
+        <div class="combo-body">
+          <span class="combo-kicker">方案 A · 紧凑双主菜（地面 7–8 天）</span>
+          <h3>梅鲁山 4D + 塔兰吉雷 &amp; 恩戈罗火山口 2–3D</h3>
+          <div class="combo-sub">适合 9–10 天年假封顶、想把火山窄脊与高密度五大兽一次拿下的行程</div>
+          <ul class="combo-days">
+            <li><b>D1</b>上海飞抵乞力马扎罗机场（JRO），45 分钟车程入住 Usa River / 阿鲁沙休整清点装备</li>
+            <li><b>D2–D5</b><strong>梅鲁山 Momella 4 天徒步</strong>（住山屋；D2 入园徒步穿越动物林区，D4 凌晨冲顶 4,566m，D5 下午返阿鲁沙洗漱休整）</li>
+            <li><b>D6</b>越野车进<strong>塔兰吉雷（Tarangire）</strong>看巨型猴面包树与百头象群，宿 Karatu 高地庄园</li>
+            <li><b>D7</b>清晨下<strong>恩戈罗恩戈罗火山口</strong>追踪黑犀牛、狮群与河马湖，傍晚返阿鲁沙或赴机场</li>
+            <li><b>D8–D10</b>可加 1 天曼雅拉湖 / 休整缓冲，自 JRO 乘返程国际航班回上海</li>
+          </ul>
+          <div class="combo-booking-tip">
+            <b>单人省钱拼法（KPAP 在榜社）：</b>梅鲁山随到随走独立发团（如 Gladys 单人 <code>USD 1,200</code> / 双人 <code>USD 941/人</code>），下山无缝接入 Altezza 固定散拼 Safari 小团（如 <code>1/19–1/22</code> 档期 <code>USD 1,254/人</code>），省去单人包陆巡高额车费。
+          </div>
+        </div>
+      </article>
+
+      <!-- Combo B -->
+      <article class="combo-card">
+        <div class="combo-photo" data-lightbox="./assets/safari-serengeti.jpg" data-caption="塞伦盖蒂—恩戈罗交界短草平原上的角马迁徙大军（1 月下旬至 2 月聚焦南部 Ndutu 产犊区） · Photo: Daniel Rosengren / CC BY 4.0">
+          <img src="./assets/safari-serengeti.jpg" alt="塞伦盖蒂草原密集的角马迁徙兽群" style="object-position: center 50%;">
+          <div class="route-badge-bar">
+            <span class="route-tag">11–12 天季节王牌</span>
+            <span class="route-peak-tag">1 月产犊季</span>
+          </div>
+        </div>
+        <div class="combo-body">
+          <span class="combo-kicker">方案 B · 大迁徙满配（地面 9–10 天）</span>
+          <h3>梅鲁山 4D + 恩戈罗 + 南塞伦盖蒂 Ndutu 4D</h3>
+          <div class="combo-sub">适合能多挤出 2 天假、不想错过 1 月底南塞伦盖蒂百万角马产犊季的人</div>
+          <ul class="combo-days">
+            <li><b>D1–D5</b>飞抵 JRO 休整 + 完成<strong>梅鲁山 4 天破火山口徒步</strong>，D5 晚住阿鲁沙恢复体力</li>
+            <li><b>D6</b>阿鲁沙出发游览塔兰吉雷国家公园，傍晚推进至 Karatu 住宿</li>
+            <li><b>D7–D8</b>穿越恩戈罗保护区深入<strong>南塞伦盖蒂 / Ndutu 湖区连住 2 晚</strong>，全天越野追踪百万角马产犊与猎豹、狮群捕食</li>
+            <li><b>D9</b>回程下<strong>恩戈罗恩戈罗火山口</strong>游览半日，傍晚返回阿鲁沙（或从 Ndutu 乘小飞机直飞阿鲁沙省去 6h 颠簸路）</li>
+            <li><b>D10–D12</b>阿鲁沙缓冲半日，JRO 乘机返程抵达国内</li>
+          </ul>
+          <div class="combo-booking-tip">
+            <b>临期 1 个月硬约束：</b>1 月底至 2 月是 Ndutu 全年最旺季，核心帐篷营地床位极紧俏——务必<strong>先向旅行社确认 Ndutu 营地余房与梅鲁山屋床位</strong>，再拍不可退机票。
+          </div>
+        </div>
+      </article>
+
+      <!-- Combo C -->
+      <article class="combo-card">
+        <div class="combo-photo" data-lightbox="./assets/safari-amboseli-kili.jpg" data-caption="肯尼亚安博塞利国家公园象群行进在乞力马扎罗雪顶背景下 · Photo: Amoghavarsha JS / CC BY-SA 3.0">
+          <img src="./assets/safari-amboseli-kili.jpg" alt="肯尼亚安博塞利象群与背后的乞力马扎罗雪山" style="object-position: center 42%;">
+          <div class="route-badge-bar">
+            <span class="route-tag">12–14 天山野深度</span>
+            <span class="route-peak-tag">NBO 进出</span>
+          </div>
+        </div>
+        <div class="combo-body">
+          <span class="combo-kicker">方案 C · 跨山穿越 + 珍稀物种（地面 10–11 天）</span>
+          <h3>肯尼亚山 6D 穿越 + Ol Pejeta &amp; 桑布鲁 / 安博塞利 3D</h3>
+          <div class="combo-sub">适合把“安静高山大穿越”放第一位、同时想看珍稀犀牛与北方特产物种的人</div>
+          <ul class="combo-days">
+            <li><b>D1–D2</b>飞抵内罗毕（NBO），北上赤道山脚重镇 Nanyuki（约 3.5h）适应海拔</li>
+            <li><b>D3–D8</b><strong>肯尼亚山 Sirimon 上 / Chogoria 下 6 天完整穿越</strong>（登顶 Point Lenana 4,985m，穿行冰斗湖与 Gorges 大峡谷，不压成 5 天防高反）</li>
+            <li><b>D9</b>出山仅开 45 分钟即入<strong>Ol Pejeta 保护区</strong>（追踪黑犀牛与全球最后两头北方白犀牛）</li>
+            <li><b>D10–D11</b>北上荒野清静的<strong>桑布鲁（Samburu）</strong>看网纹长颈鹿、细纹斑马、长颈羚（或回南线<strong>安博塞利</strong>拍雪山象群）</li>
+            <li><b>D12–D14</b>返回内罗毕乘国际航班回国（单国 NBO 往返免去肯坦陆路过境黄热病查验）</li>
+          </ul>
+          <div class="combo-booking-tip">
+            <b>预算与体验优势：</b>肯尼亚山的跨山穿越丰富度明显胜过梅鲁单线往返；且飞 NBO 机票与肯尼亚 Safari 包车/营地梯度普遍比坦桑尼亚更友好。
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>综合方案对比</th>
+            <th>建议总假期（含飞行）</th>
+            <th>地面套餐参考（每人）</th>
+            <th>1 月下旬核心动物看点</th>
+            <th>主要取舍与适用人群</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>梅鲁山 4D + 塔兰吉雷/恩戈罗 2–3D</td>
+            <td><strong>9–10 天</strong>（最紧凑可行）</td>
+            <td>约 USD 1,850–2,500<br><span class="small">（2 人包车或单人拼 Safari 团）</span></td>
+            <td>巨型猴面包树象群、火山口高密度五大兽（含黑犀牛与狮群）</td>
+            <td>9–10 天假期的最优平衡解；住山屋恢复快，但梅鲁山为单线往返</td>
+          </tr>
+          <tr>
+            <td>梅鲁山 4D + 恩戈罗 + Ndutu 4D</td>
+            <td><strong>11–12 天</strong></td>
+            <td>约 USD 2,400–3,300+</td>
+            <td><strong>百万角马产犊季（Calving Season）</strong>+ 大猫捕食高峰 + 火山口五大兽</td>
+            <td>1 月底东非生态奇观天花板；预算较高且 Ndutu 营地需抢订</td>
+          </tr>
+          <tr>
+            <td>肯尼亚山 6D + Ol Pejeta/桑布鲁 3D</td>
+            <td><strong>12–14 天</strong></td>
+            <td>约 USD 1,750–2,500</td>
+            <td>黑白犀牛保护区、桑布鲁“北方特产五兽”（或安博塞利雪山象群）</td>
+            <td>徒步穿越质感最强、游客密度低、综合性价比高；无角马大迁徙场面</td>
+          </tr>
+          <tr>
+            <td>乞力马扎罗 7D + 浓缩 Safari 2D</td>
+            <td><strong>12–13 天</strong>（勿硬塞进 10 天）</td>
+            <td>约 USD 3,600–4,500+</td>
+            <td>塔兰吉雷 + 恩戈罗恩戈罗火山口两日速览</td>
+            <td>兼顾“非洲最高峰 5,895m + 看动物”，但体能消耗、公园税费与小费总额最高</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="operator-box">
+      <h3>2027 年 1 月中下旬已核验 KPAP 在榜坦桑本土直营社实盘线索</h3>
+      <p class="small" style="margin:0">以下 3 家均在 <a href="https://mountainexplorers.org/partner-for-responsible-travel-program/partners-for-responsible-travel/" target="_blank" rel="noopener">IMEC / KPAP 官方现行合规伙伴名录</a> 核验在榜（坦桑本土直营无欧美中间商溢价；注意部分网帖推荐的 Top Climbers、Climbing Kilimanjaro、Monkey Adventures 目前不在官方现行名录中）：</p>
+      <div class="operator-grid">
+        <div class="operator-item">
+          <b>Gladys Adventure &amp; Safaris（高性价比直营）</b>
+          梅鲁山 4D 随到随走独立团明码标价（1 人 <code>USD 1,200</code> / 2 人 <code>USD 941/人</code>）；乞力马扎罗 Rongai 7D 独立团 1 人仅 <code>USD 2,942</code>（含 2 晚酒店），另设 <code>1/16</code> Lemosho 8D（<code>USD 2,504</code>）与 <code>1/27</code> Lemosho 7D（<code>USD 2,271</code>）公开散拼；支持定制私人陆巡 Safari。<br>
+          <a href="https://gladysadventure.com/kilimanjaro.html" target="_blank" rel="noopener">查看官网团期与梅鲁/Safari 报价 ↗</a>
+        </div>
+        <div class="operator-item">
+          <b>Eco-Africa Climbing（1 人保发精品社）</b>
+          公开散拼 1 人报名即保发团、无单人差价（定金 <code>USD 300</code>）：现成开放 <strong><code>2027.01.18–01.28</code> Northern Circuit 北环 9D 散拼（<code>USD 3,510</code>，含 2 晚酒店）</strong> 及 <code>1/14</code>、<code>1/23</code> Lemosho 7D 散拼（<code>USD 2,950</code>）；梅鲁山 4D <code>USD 1,200</code>，可衔接 2–3 天北环 Safari。<br>
+          <a href="https://eco-africaclimbing.com/kilimanjaro-join-group/" target="_blank" rel="noopener">查看官网 1 月散拼日历 ↗</a>
+        </div>
+        <div class="operator-item">
+          <b>Altezza Travel（顶配安全与现成散拼 Safari）</b>
+          自有大型车队与高配医疗营地：开放 <strong><code>2027.01.19–01.22</code> 塔兰吉雷+恩戈罗 4 日散拼 Safari（<code>USD 1,254/人</code>，极适合单人爬完梅鲁山无缝拼车）</strong>，以及 <code>1/16–1/24</code>（含常规团与全女团）、<code>1/24–2/1</code> Lemosho 7D 散拼（<code>USD 3,360</code>）。<br>
+          <a href="https://altezzatravel.com/tanzania-safari/groups/join-safari-20jan2027" target="_blank" rel="noopener">查看 1 月散拼 Safari 与登山档期 ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 -->
+  <section id="crowds">
+    <div class="section-head">
+      <div>
+        <span class="section-num">Section 05</span>
         <h2>地貌切片与“人少”的真实含义</h2>
       </div>
       <span class="small">拒绝编造“拥挤度打分”，按路段拆解真实体感</span>
@@ -1573,11 +1883,11 @@ footer p { margin: 0 0 6px; max-width: 780px; }
     <p class="note">四条路线不存在同一季节、同一统计口径的公开逐日人流数据，因此本指南不编造“拥挤指数”。订团时直接问运营商三件事更有效：① 同日预计出发队伍数；② 目标营地/山屋当晚是否接近满员；③ 冲顶夜能否提前或错峰 45–60 分钟出发。</p>
   </section>
 
-  <!-- 05 -->
+  <!-- 06 -->
   <section id="safety">
     <div class="section-head">
       <div>
-        <span class="section-num">Section 05</span>
+        <span class="section-num">Section 06</span>
         <h2>高海拔与安全：不能只拿平地体能衡量</h2>
       </div>
       <span class="small">急性高山病（AMS）与平地马拉松/健身水平无直接免疫关系</span>
@@ -1623,11 +1933,11 @@ footer p { margin: 0 0 6px; max-width: 780px; }
     <p class="note">本页不构成医疗建议。既往高海拔反应史、心肺基础状况、预防性用药（如乙酰唑胺 Acetazolamide 禁忌与剂量）请于出发前咨询旅行医学门诊。一旦出现持续剧烈头痛、静息呼吸困难、步态不稳（共济失调）或意识模糊，唯一正确动作是立即下撤。</p>
   </section>
 
-  <!-- 06 -->
+  <!-- 07 -->
   <section id="ethics">
     <div class="section-head">
       <div>
-        <span class="section-num">Section 06</span>
+        <span class="section-num">Section 07</span>
         <h2>当地劳动与背夫伦理核查</h2>
       </div>
       <span class="small">雇佣背夫本身不是剥削，压低报价转嫁给超重与欠薪才是问题根源</span>
@@ -1723,12 +2033,12 @@ Best regards</pre>
     </div>
   </section>
 
-  <!-- 07 -->
+  <!-- 08 -->
   <section id="budget">
     <div class="section-head">
       <div>
-        <span class="section-num">Section 07</span>
-        <h2>费用与时间：预算规划口径</h2>
+        <span class="section-num">Section 08</span>
+        <h2>费用、时间与上海往返 JRO 机票实盘提示</h2>
       </div>
       <span class="small">山上套餐价受团队人数、公园门票税费、营地规格与员工配比影响显著</span>
     </div>
@@ -1777,7 +2087,7 @@ Best regards</pre>
             <td>肯尼亚山 5–6 天</td>
             <td>约 USD 850–1,400</td>
             <td>约 8–10 天</td>
-            <td>国际机票、肯尼亚 eTA、内罗毕/南유基住宿、山脚四驱车接驳（务必确认是否含在报价内）、团队小费、装备与保险</td>
+            <td>国际机票、肯尼亚 eTA、内罗毕/南纽基（Nanyuki）住宿、山脚四驱车接驳（务必确认是否含在报价内）、团队小费、装备与保险</td>
           </tr>
           <tr>
             <td>乞力马扎罗 Rongai 7 天</td>
@@ -1794,14 +2104,21 @@ Best regards</pre>
         </tbody>
       </table>
     </div>
-    <p class="small" style="margin-top:10px">注：乞力马扎罗国家公园官方每日保护费、露营费与救援费本身就很高（7–9 天仅官方规费即达近千美元），因此远低于成本线的报价几乎必然意味着偷逃规费或克扣背夫薪资。</p>
+    <p class="small" style="margin-top:10px">注：乞力马扎罗国家公园官方每日保护费、露营费与救援费本身就很高（7–9 天仅官方规费即达近千美元），恩戈罗恩戈罗下火山口还另收单车服务费（约 USD 295/车），因此远低于成本线的报价几乎必然意味着偷逃规费或克扣背夫薪资。</p>
+
+    <div class="note">
+      <b>2027 年 1 月中下旬上海（PVG）往返乞力马扎罗（JRO）9–10 天实测购票避坑参考：</b><br>
+      ① <strong>周中出发（如 1/14、1/18、1/21、1/25）比周末便宜 ¥1,500–3,000</strong>；搜票列表最低的 <code>¥6,978–7,335</code>（经印度加尔各答/孟买 3 转）多为<strong>不含行李的“自助转机”非联程票</strong>（单程超 50 小时且涉印度过境签），徒步出行切勿误买。<br>
+      ② <strong>¥8,390–8,950 高性价比档</strong>：如阿联酋航空 + Precision Air 联程（<code>PVG–DXB–NBO–JRO</code>，含 2 件免费托运行李可托运登山杖，且内罗毕中转均 <code>&lt; 6 小时</code> 不触发 12 小时黄热病过境红线；注意避开同价位内罗毕转机超 12h 或亚的斯亚贝巴回程转机 16h+ 的航班）。<br>
+      ③ <strong>¥10,801–11,334 省心纯 1 转档</strong>：土耳其航空经伊斯坦布尔（<code>PVG–IST–JRO</code>，单程约 21.5h，中转仅 2.5–3.5h，含托运行李且 <strong>100% 不经过任何黄热病风险国</strong>，如 <code>1/25→2/2</code> 或 <code>1/18→1/27</code>）。
+    </div>
   </section>
 
-  <!-- 08 -->
+  <!-- 09 -->
   <section id="visa">
     <div class="section-head">
       <div>
-        <span class="section-num">Section 08</span>
+        <span class="section-num">Section 09</span>
         <h2>签证与黄热病疫苗：购票前按完整航线核实</h2>
       </div>
       <span class="small">以下基于中国大陆普通护照假设，出票前以官方最新条例为准</span>
@@ -1852,64 +2169,66 @@ Best regards</pre>
     </div>
   </section>
 
-  <!-- 09 -->
+  <!-- 10 -->
   <section id="window">
     <div class="section-head">
       <div>
-        <span class="section-num">Section 09</span>
-        <h2>2027 年 1 月底出发：一个月准备窗口的现实推进顺序</h2>
+        <span class="section-num">Section 10</span>
+        <h2>2027 年 1 月中下旬出发：一个月准备窗口推进顺序</h2>
       </div>
-      <span class="small">1 月下旬通常处于东非短旱季窗口，但订团顺序决定容错率</span>
+      <span class="small">1 月下旬通常处于东非短旱季与产犊季窗口，但订团顺序决定容错率</span>
     </div>
 
     <div class="callout-grid">
       <article class="callout-card">
-        <h3>第一步：先锁团期与名额，后出不可退机票 <span>倒计时 D-30 ~ D-21</span></h3>
-        <p>准备窗口仅约一个月时，切忌先买特价不可退国际机票再去凑团。正确顺序是：锁定 2–3 家候选合规运营商 → 核实 1 月底现成散拼团期（或独立小团档期）与山屋/营地余位 → 核对签证/eTA 审批周期与中转航线检疫规则 → 同时锁定团位与机票。</p>
+        <h3>第一步：先锁团期、山屋与 Safari 营地，后出机票 <span>倒计时 D-30 ~ D-21</span></h3>
+        <p>准备窗口仅约一个月时，切忌先买特价不可退机票再找团。正确顺序：向 2–3 家 KPAP 在榜本土社发询盘 → 确认目标日期的散拼余位（或梅鲁山 Miriakamba / Saddle 山屋床位 + Safari 营地房态，尤其 1 月底紧俏的 Ndutu 帐篷营地）→ 核对中转航线检疫规则 → 同步锁团出票。</p>
       </article>
       <article class="callout-card">
-        <h3>第二步：留足抵达缓冲，绝不砍山上适应日 <span>总行程预留</span></h3>
-        <p>长途洲际飞行叠加托运行李延误风险，进山前至少在阿鲁沙/莫希或内罗毕预留 1 整天休整与装备清点；出山后预留半天至 1 天缓冲再接返程国际航班。总请假跨度参考：梅鲁山 7–9 天、肯尼亚山 8–10 天、Rongai 10–12 天、Northern Circuit 12–14 天。</p>
+        <h3>第二步：留足进山缓冲，按「先山后猎」排总假 <span>总行程预留</span></h3>
+        <p>洲际飞行叠加托运行李（登山杖/睡袋）延误风险，进山前至少在阿鲁沙/莫希或内罗毕预留 1 晚休整；下山后再接 Safari。总请假跨度：梅鲁山+北环精华 Safari 约 9–10 天（加 Ndutu 约 11–12 天）；Rongai 纯山 10–11 天；肯尼亚山+Safari 或北环大线约 12–14 天。</p>
       </article>
     </div>
 
-    <p class="note">季节提醒：1 月至 2 月中旬通常是三座山降水相对较少、视野较通透的登山季窗口，但赤道高海拔天气随时可能出现午后雨雪或山顶强风低温（冲顶夜体感可达 -10°C 至 -15°C 以下），防寒分层与防水装备不可按“非洲炎热”经验准备。</p>
+    <p class="note">季节提醒：1 月至 2 月中旬通常是三座山降水相对较少、视野较通透的登山季窗口，但赤道高海拔天气随时可能出现午后雨雪或山顶强风低温（冲顶夜体感可达 -10°C 至 -15°C 以下），防寒分层与防水装备不可按“非洲草原炎热”经验准备。</p>
   </section>
 
-  <!-- 10 -->
+  <!-- 11 -->
   <section id="checklist">
     <div class="section-head">
       <div>
-        <span class="section-num">Section 10</span>
+        <span class="section-num">Section 11</span>
         <h2>预订前逐项核查清单（可勾选自动保存）</h2>
       </div>
       <div class="checklist-toolbar">
-        <span class="small" id="check-progress">已核查 0 / 12 项</span>
+        <span class="small" id="check-progress">已核查 0 / 14 项</span>
         <button type="button" class="action-btn ghost" id="reset-checks" style="padding:5px 11px;font-size:12px">重置勾选</button>
       </div>
     </div>
 
     <div class="check-grid">
       <article class="check-card">
-        <h3>路线、海拔与安全防线</h3>
+        <h3>路线、海拔与机票检疫防线</h3>
         <ul class="check-list">
           <li><label class="check-label"><input type="checkbox" data-check="c1"><span>拿到逐日起点、最高点、睡眠营地海拔与预计徒步小时数</span></label></li>
           <li><label class="check-label"><input type="checkbox" data-check="c2"><span>确认适应日真实存在，未被营销话术把“抵离酒店日”混算进山上天数</span></label></li>
           <li><label class="check-label"><input type="checkbox" data-check="c3"><span>确认主向导野外急救资质、每日早晚血氧监测与强制下撤标准</span></label></li>
           <li><label class="check-label"><input type="checkbox" data-check="c4"><span>确认随队医用氧气、担架及下撤车辆接驳责任方（尤其 Chogoria 林道段）</span></label></li>
           <li><label class="check-label"><input type="checkbox" data-check="c5"><span>个人旅行保险已明确包含对应最高海拔（5,000m / 6,000m）徒步医疗与救援</span></label></li>
-          <li><label class="check-label"><input type="checkbox" data-check="c6"><span>核对完整国际航段中转国与停留时长，确认签证/eTA 与黄热病证书要求</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c6"><span>国际联程机票已确认含托运行李额（托运登山杖），且风险国中转停留 &lt; 12 小时</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c13"><span>梅鲁山屋床位 / 1 月底 Safari 营地（尤其 Ndutu）余房已在出不可退机票前书面锁位</span></label></li>
         </ul>
       </article>
 
       <article class="check-card">
-        <h3>团队伦理与报价透明度</h3>
+        <h3>团队伦理、Safari 明细与报价透明度</h3>
         <ul class="check-list">
-          <li><label class="check-label"><input type="checkbox" data-check="c7"><span>乞力马扎罗线已核对 KPAP 当前官方合作名单（肯尼亚山/梅鲁山已拿到书面员工政策）</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c7"><span>已在 IMEC / KPAP 官方现行名录核对运营商状态（梅鲁/肯尼亚山已拿到书面员工政策）</span></label></li>
           <li><label class="check-label"><input type="checkbox" data-check="c8"><span>书面确认背夫单人负重上限（18–20kg）及入园/营地现场称重机制</span></label></li>
           <li><label class="check-label"><input type="checkbox" data-check="c9"><span>确认员工基础日薪独立按时发放，并拿到透明的公开小费建议与直发明细</span></label></li>
           <li><label class="check-label"><input type="checkbox" data-check="c10"><span>确认背夫与向导均享有意外与高山医疗保险，且雇主保障其防寒雨具与三餐帐篷</span></label></li>
-          <li><label class="check-label"><input type="checkbox" data-check="c11"><span>报价单已逐项列明国家公园门票、露营/山屋费、救援费及增值税（18% VAT）归属</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c11"><span>徒步报价单已列明公园门票、露营/山屋费、救援费及 18% VAT 归属</span></label></li>
+          <li><label class="check-label"><input type="checkbox" data-check="c14"><span>Safari 报价已明确四驱陆巡车型（私人或拼车上限人数）、恩戈罗下火山口车费及住宿名单</span></label></li>
           <li><label class="check-label"><input type="checkbox" data-check="c12"><span>明确极端天气改线、个人高反提前下撤产生的额外交通/酒店费用承担规则</span></label></li>
         </ul>
       </article>
@@ -1935,8 +2254,8 @@ Best regards</pre>
         <p>在<strong>乞力马扎罗 Rongai（7 天）与 Northern Circuit（8–9 天）</strong>之间按假期与预算选：Rongai 天数更紧凑、北坡上山相对清静；Northern Circuit 给足高海拔适应曲线，但两者冲顶段都会汇入主峰人流。</p>
       </article>
       <article class="callout-card">
-        <h3>如果总假期最紧、钟情破火山口窄脊</h3>
-        <p>看<strong>梅鲁山 Momella（4 天）</strong>。山上仅需 4 天且火山灰锥与马蹄形峭壁视觉冲击力极强，但短行程绝不等于轻松散步，冲顶夜的爬升时长与山脊暴露感需严肃对待。</p>
+        <h3>如果想在 9–12 天把徒步与 Safari 一次走满</h3>
+        <p>9–10 天总假期选<strong>梅鲁山 4 天 + 塔兰吉雷 &amp; 恩戈罗恩戈罗火山口 2–3 天</strong>（JRO 同城零折腾，11–12 天可加南塞伦盖蒂 Ndutu 产犊季）；若有 12–14 天且更看重徒步穿越本身，选<strong>肯尼亚山 6 天 + Ol Pejeta &amp; 桑布鲁</strong>。</p>
       </article>
       <article class="callout-card">
         <h3>如果劳动伦理是不可妥协的硬门槛</h3>
@@ -1945,25 +2264,25 @@ Best regards</pre>
     </div>
   </section>
 
-  <!-- 11 -->
+  <!-- 12 -->
   <section id="sources">
     <div class="section-head">
       <div>
-        <span class="section-num">Section 11</span>
+        <span class="section-num">Section 12</span>
         <h2>参考资料与官方核验入口</h2>
       </div>
       <span class="small">公园规费、入境政策与合作社名录会动态更新，预订前请以官方页面为准</span>
     </div>
 
     <ol class="sources">
-      <li><a href="https://www.kws.go.ke/" target="_blank" rel="noopener">Kenya Wildlife Service（KWS）</a>：肯尼亚山国家公园官方管理、入园规费与安全指引。</li>
+      <li><a href="https://www.kws.go.ke/" target="_blank" rel="noopener">Kenya Wildlife Service（KWS）</a>：肯尼亚山、安博塞利等国家公园官方管理、入园规费与安全指引。</li>
       <li><a href="https://www.mountainclubkenya.com/" target="_blank" rel="noopener">Mountain Club of Kenya（MCK）</a>：肯尼亚山各徒步/攀登路线历史、营地与山地资料。</li>
-      <li><a href="https://www.tanzaniaparks.go.tz/" target="_blank" rel="noopener">Tanzania National Parks（TANAPA）</a>：阿鲁沙国家公园（梅鲁山）与乞力马扎罗国家公园官方管理机构。</li>
-      <li><a href="https://www.kilimanjaro-porters.org/" target="_blank" rel="noopener">Kilimanjaro Porters Assistance Project（KPAP）</a>：独立背夫权益监督项目、现行合规合作旅行社名录与小费指南。</li>
+      <li><a href="https://www.tanzaniaparks.go.tz/" target="_blank" rel="noopener">Tanzania National Parks（TANAPA）</a>：阿鲁沙（梅鲁山）、乞力马扎罗、塔兰吉雷与塞伦盖蒂国家公园官方管理机构。</li>
+      <li><a href="https://www.ncaa.go.tz/" target="_blank" rel="noopener">Ngorongoro Conservation Area Authority（NCAA）</a>：恩戈罗恩戈罗火山口与 Ndutu 保护区官方管理机构。</li>
+      <li><a href="https://mountainexplorers.org/partner-for-responsible-travel-program/partners-for-responsible-travel/" target="_blank" rel="noopener">IMEC / KPAP 官方现行合规旅行社名录</a>：独立背夫权益监督项目与坦桑尼亚在榜合规运营商实时核验库。</li>
       <li><a href="https://www.etakenya.go.ke/" target="_blank" rel="noopener">Kenya Electronic Travel Authorisation（eTA）</a>：肯尼亚政府官方电子旅行许可申请入口。</li>
       <li><a href="https://www.immigration.go.tz/" target="_blank" rel="noopener">Tanzania Immigration Services Department</a>：坦桑尼亚官方电子签证与入境规定。</li>
       <li><a href="https://www.who.int/health-topics/yellow-fever" target="_blank" rel="noopener">World Health Organization – Yellow Fever</a>：世卫组织黄热病流行区名录与国际预防接种证书规范。</li>
-      <li><a href="https://www.cdc.gov/yellow-book/" target="_blank" rel="noopener">CDC Yellow Book（Health Information for International Travel）</a>：高海拔旅行医学预防与各国黄热病入境规则参考。</li>
     </ol>
 
     <details class="photo-credits">
@@ -1980,6 +2299,9 @@ Best regards</pre>
         <li>Rongai 侧 Mawenzi 峰：<em>Mawenzi 2009</em> by Christoph Strässler (CC BY-SA 2.0)</li>
         <li>Uhuru Peak 顶峰雪脊：<em>Uhuru Peak Mt. Kilimanjaro 1</em> via Wikimedia Commons (CC BY-SA 3.0)</li>
         <li>高海拔营地背夫与向导团队：<em>Kilimanjaro porters on the higher camps</em> by FokshaAnatolii (CC BY-SA 4.0)</li>
+        <li>恩戈罗恩戈罗火山口全景：<em>2019 Ngorongoro Crater</em> by PLBechly (CC BY-SA 4.0)</li>
+        <li>塞伦盖蒂角马大迁徙兽群：<em>Wildebeest Migration in Serengeti National Park, Tanzania</em> by Daniel Rosengren (CC BY 4.0)</li>
+        <li>安博塞利象群与乞力马扎罗：<em>Elephants at Amboseli national park against Mount Kilimanjaro</em> by Amoghavarsha JS (CC BY-SA 3.0)</li>
       </ul>
     </details>
   </section>
@@ -2007,28 +2329,39 @@ Best regards</pre>
 (function () {
   // 1. Decision Compass -> In-place recommendation + Table column highlight
   var picks = {
+    safari: {
+      col: "meru",
+      tag: "优先细看 · TANZANIA · 9–10 天双主菜",
+      title: "梅鲁山 Momella（4D）+ 塔兰吉雷 & 恩戈罗恩戈罗火山口 Safari（2–3D）",
+      desc: "9–10 天总假期唯一能从容拿下“4,566m 破火山口窄脊 + 世界级火山口动物奇观”的不赶路组合：国际航班同样直落乞力马扎罗机场（JRO），山脚阿鲁沙本身就是坦桑北环 Safari 总起点，零国内转机折腾。",
+      tradeoff: "坚持「先爬山、后 Safari」；若假期能放宽到 11–12 天，可进一步延伸至南塞伦盖蒂 Ndutu 蹲守 1 月底百万角马产犊季，但须先锁营地与山屋余位再出机票。"
+    },
     kenya: {
-      tag: "优先细看 · KENYA · 6 天版",
-      title: "肯尼亚山 Sirimon–Chogoria 跨山穿越",
-      desc: "不执着于“非洲第一高度”头衔时，这条线在景观层次、跨山穿越感与清静度上非常突出：西侧 Sirimon 稳步爬升，东侧 Chogoria 下撤途经 Gorges Valley 峡谷与冰斗湖，视觉跨度极大。",
-      tradeoff: "徒步登顶点为 Point Lenana（4,985m），主峰 Batian/Nelion 属技术攀岩；建议选 6 天版留出适应日，并提前确认 Chogoria 侧下撤四驱车接驳位置。"
+      col: "kenya",
+      tag: "优先细看 · KENYA · 6 天穿越（加 Safari 约 12–14 天）",
+      title: "肯尼亚山 Sirimon–Chogoria 跨山穿越（可顺接 Ol Pejeta / 桑布鲁）",
+      desc: "不执着于“非洲第一高度”头衔时，这条线在景观层次、跨山穿越感与清静度上非常突出：西侧 Sirimon 稳步爬升，东侧 Chogoria 下撤途经 Gorges Valley 峡谷与冰斗湖；出山 45 分钟即达 Ol Pejeta 犀牛保护区。",
+      tradeoff: "徒步登顶点为 Point Lenana（4,985m），主峰 Batian/Nelion 属技术攀岩；建议选 6 天版留出适应日，若再加 3 天肯尼亚 Safari 建议总假期预留 12–14 天。"
     },
     rongai: {
-      tag: "优先细看 · TANZANIA · 7 天版",
+      col: "rongai",
+      tag: "优先细看 · TANZANIA · 7 天版（总假期约 10–11 天）",
       title: "乞力马扎罗 Rongai 北坡路线",
       desc: "目标明确锁定非洲最高点 Uhuru Peak（5,895m），同时希望避开南坡热门路线前几天的拥挤人潮；北坡气候相对干燥，Mawenzi 锯齿峰下的营地景观独特。",
-      tradeoff: "务必核实山上有完整 7 天并包含 Mawenzi Tarn 适应日；抵达 Kibo 大本营及冲顶夜仍会与其他路线队伍汇合，并非全程无人。"
+      tradeoff: "山上 7 天加莫希前后酒店已占满 9 天地面时间，9–10 天总假仅够纯登山（若强加 2 天 Safari 需扩至 12–13 天）；冲顶夜仍会与其他路线队伍汇合。"
     },
     northern: {
-      tag: "优先细看 · TANZANIA · 8–9 天版",
+      col: "northern",
+      tag: "优先细看 · TANZANIA · 8–9 天版（总假期约 12–13 天）",
       title: "乞力马扎罗 Northern Circuit 北环大线",
       desc: "四条路线中海拔适应节奏最从容的方案：在 3,800–4,200m 区间连续多晚“爬高睡低”环绕寂静北坡，大幅提升 5,895m 冲顶安全性与体感舒适度。",
-      tradeoff: "总旅行时间最长（建议预留 12–14 天）、套餐预算与小费总额最高；1 个月准备窗口内需尽快核实现成团期。"
+      tradeoff: "纯登山总旅行时间即需 12–13 天、套餐预算与小费总额最高；1 个月准备窗口内可优先锁 Eco-Africa 1/18 现成北环散拼或 Gladys 独立团。"
     },
     meru: {
-      tag: "优先细看 · TANZANIA · 4 天版",
+      col: "meru",
+      tag: "优先细看 · TANZANIA · 4 天版（纯山总假 7–8 天）",
       title: "梅鲁山 Momella 破火山口往返线",
-      desc: "总假期最紧凑（总行程 7–9 天即可成行），却能走上极具视觉张力的马蹄形破火山口窄脊，近距离俯瞰内部火山灰锥并远眺乞力马扎罗。",
+      desc: "山上天数最短（仅 4 天），却能走上极具视觉张力的马蹄形破火山口窄脊，近距离俯瞰内部火山灰锥并远眺乞力马扎罗，山屋住宿免去寒夜搭帐。",
       tradeoff: "海拔 4,566m 低于另两座山，但冲顶日极长且局部山脊暴露；全山单一主线共用山屋，须按规定由国家公园武装护林员陪同。"
     }
   };
@@ -2055,7 +2388,7 @@ Best regards</pre>
       titleEl.textContent = d.title;
       descEl.textContent = d.desc;
       tradeEl.textContent = d.tradeoff;
-      setHighlightedCol(key);
+      setHighlightedCol(d.col || key);
     });
   });
 
